@@ -212,20 +212,28 @@
     {
       "slug": "container-consolidation-multi-supplier-shipping",
       "title": "Container Consolidation: How to Ship from Multiple Chinese Factories in One Container",
-      "meta_desc": "Buying from five factories does not require five containers. How consolidation works for multi-supplier orders, what it costs, and how to avoid damage and customs trouble.",
+      "meta_desc": "Buying from five factories does not require five containers. How container consolidation works, what it costs against a full container, the 2026 customs inspection reform, and the tax and insurance traps inside a shared load.",
       "angle": "讲清拼柜的价值与坑：单品类小批量分散采购的运输成本占比；拼柜流程（各厂送货到集货仓→统一报关→统一装柜→目的港分批）；风险（货值混装、破损责任不清、申报品名不一致被查验）。给适合拼柜的品类特征与非食品/易碎品注意点。",
       "faq": [
         [
-          "What is container consolidation in China sourcing?",
-          "It is combining goods from several factories or suppliers into one container so you pay for one shipment instead of several. A buying office or consolidator receives each supplier's goods at their warehouse, handles one export declaration, and ships the whole container to your destination."
+          "How much does consolidating several factories into one container actually save?",
+          "The saving comes almost entirely from eliminating duplicated per-shipment costs: ocean booking, customs clearance, terminal handling, security filings, documentation and the forwarder's handling. On a worked example using real drinkware carton data, four suppliers shipping separately cost USD 1,908 to 2,261 in freight, while the same goods consolidated into one shared container cost USD 1,291 to 1,644, a saving of roughly USD 600 at the midpoint on an 8.82 CBM order. The saving scales with the number of suppliers, so three or more is the point where it becomes material. Consolidation does not reduce your per-unit product cost, and it does not reduce the volume your goods occupy, so a buyer who was comparing consolidation against a full container needs to check cube utilisation first."
         ],
         [
-          "What are the risks of consolidating goods from different factories?",
-          "Damage attribution is harder if something breaks, liability between the consolidator and each factory is unclear, and mixing different product categories under one declaration can attract a customs inspection. Declare each item accurately even when consolidated, and keep separate photographs and packing lists per supplier."
+          "Should I ship LCL or FCL when I am buying from several suppliers?",
+          "For a consolidated order that does not fill a container, shared cargo is nearly always cheaper. In the example above, a 40-foot high cube would have cost about three times the consolidated shared shipment because the order filled only 13% of the container's usable cube. Shared cargo generally becomes the wrong choice above roughly 12 to 18 CBM on the Europe lane, 22 to 28 CBM to the US West Coast and 24 to 30 CBM to the US East Coast, based on November 2026 rates. The correct approach is to ask for both quotes against your actual measured volume and compare delivered cost, not to pick by rule of thumb."
         ],
         [
-          "When is consolidation not worth it?",
-          "It is not worth it when your total volume already fills a container from one factory, when every item is fragile and needs careful separation, or when the consolidator charges a fee that exceeds the freight you saved. Ask for the delivered cost comparison, not just the freight rate."
+          "Who names the goods on the customs paperwork when several factories share a container?",
+          "Ideally each factory, on its own declaration. Chinese customs rules allow one declaration to carry only one bill of lading number and only one supervision mode, and the export rebate rules require the commodity name and unit of measure on a declaration to match the purchase invoice supporting the claim. That combination means the structure that preserves every supplier's rebate right is one declaration per factory under that factory's own name, with a single master bill of lading over the top. A consolidator offering one combined declaration for every supplier should be asked to explain who is named as the domestic shipper on each line and how many declarations the arrangement creates."
+        ],
+        [
+          "What happens if one supplier's goods are held at customs and the rest of the container is fine?",
+          "Under the inspect-before-loading model now in national use in China, cargo is examined as loose cargo in a customs-supervised consolidation warehouse, each supplier's declaration is handled as a separate regulatory unit, and released goods are loaded while other cargo is still being examined. That materially reduces the chance of one supplier's problem stopping the whole container. In a private consolidation warehouse without that capability, a physical inspection of one line can delay the entire box, so ask before you book whether the warehouse operates the customs-supervised model, and get the delay and cost allocation rule agreed in writing before loading."
+        ],
+        [
+          "Does one cargo insurance policy cover a consolidated container?",
+          "Not reliably, and this is the most common failure point in consolidation claims. Standard all-risks cover terminates when goods are discharged at a warehouse or storage place chosen for allocation or distribution, which in a multi-destination consolidation can happen before the goods reach the final buyer. The arrangement that works is separate cover by consignee and destination, or written confirmation from the insurer that the transport wording has been extended. Separately, the clause excluding loss from improper packing expressly treats stowage in a container as part of packing, so damage caused by another consignor's loading can be refused. Confirm in writing whether the seller is named as a co-insured for the period before loading, because under FOB terms the buyer's policy may not attach until the goods are on board."
         ]
       ],
       "opening": "Ordering from five factories does not require five containers and five freight invoices. It also does not automatically work. Consolidation solves a real cost problem when the goods are handled carefully and declared honestly, and creates real problems when they are not."
