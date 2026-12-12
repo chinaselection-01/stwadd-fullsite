@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="canonical" href="https://www.stwadd.com/expo.html">
-<title>Tap · Follow · Share — Claim Your Christmas Gift | STWADD</title>
-<meta name="description" content="You're at the STWADD booth. Scan or tap, follow our socials, share the post and claim a Christmas gift — a festive surprise or a 2-in-1 stylus pen. Download the 2027 catalogue and chat with us on WhatsApp.">
+<title>Share · Repost — Claim Your Christmas Gift | STWADD</title>
+<meta name="description" content="At the STWADD booth. Forward this page, repost our video, and claim a Christmas gift — a festive surprise or a 2-in-1 stylus pen. Download the 2027 catalogue and chat on WhatsApp.">
 <meta name="keywords" content="STWADD booth gift, Christmas trade show giveaway, drinkware supplier, 2027 catalogue download">
-<meta property="og:title" content="STWADD Christmas Gift — Tap, Follow, Share">
-<meta property="og:description" content="At our booth? Follow, share and pick your Christmas gift. Plus the 2027 catalogue and instant WhatsApp chat.">
+<meta property="og:title" content="STWADD Christmas Gift — Share, Repost, Claim">
+<meta property="og:description" content="At our booth? Forward this page and repost our video to pick your Christmas gift. Plus the 2027 catalogue and instant WhatsApp chat.">
 <meta property="og:image" content="https://www.stwadd.com/images/expo-share.jpg">
 <meta property="og:url" content="https://www.stwadd.com/expo.html">
 <link rel="stylesheet" href="/css/mobile-responsive-patch.css">
@@ -17,6 +17,17 @@
   *{margin:0;padding:0;box-sizing:border-box}
   body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-tap-highlight-color:transparent}
   a{color:inherit}
+  /* 阿拉伯语对照：从右往左，作为英文下方的浅色小字 */
+  .ar{display:block;direction:rtl;unicode-bidi:embed;font-family:'Noto Naskh Arabic','Geeza Pro','Traditional Arabic',Arial,sans-serif;line-height:1.9}
+  .ar-h{display:block;direction:rtl;unicode-bidi:embed;font-family:'Noto Naskh Arabic','Geeza Pro','Traditional Arabic',Arial,sans-serif;font-size:.82em;font-weight:700;margin-top:3px}
+  .hero .ar{color:#e6d9a8;font-size:14px;margin-top:6px}
+  .sec-h .ar-h{font-size:15px;color:var(--muted);font-weight:600}
+  .step .ar-h{color:var(--green);font-size:15px}
+  .step .ar{color:#9aa3ad;font-size:12px;margin-top:5px}
+  .gift .ar-h{color:var(--green);font-size:16px}
+  .gift p .ar{color:#9aa3ad;font-size:12px}
+  .lead-n .ar,.sec-note .ar{color:#9aa3ad}
+  .lead-btn .ar{font-size:14px;font-weight:600;opacity:.9}
   .hero{background:linear-gradient(160deg,var(--green),var(--green2));color:#fff;padding:20px 20px 38px;text-align:center;position:relative;overflow:hidden}
   .hero:before{content:'';position:absolute;top:0;left:0;right:0;height:8px;background:linear-gradient(90deg,var(--red),var(--gold),var(--red))}
   .snow{position:absolute;color:rgba(255,255,255,.13);font-size:26px;pointer-events:none}
@@ -71,6 +82,9 @@
   .actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}
   @media(max-width:560px){.actions{grid-template-columns:1fr}}
   .btn{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;border-radius:12px;padding:16px 18px;font-weight:800;font-size:16px;transition:transform .12s}
+  .btn.share{background:#0b2545;color:#fff;border:none;width:100%;cursor:pointer;font-size:18px;margin-bottom:12px;flex-direction:column;gap:2px}
+  .btn.share .ar{color:#9fc5e8;font-size:14px;font-weight:600}
+  .btn.share:hover{transform:translateY(-2px)}
   .btn:hover{transform:translateY(-2px)}
   .btn.pdf{background:var(--green);color:#fff}
   .btn.wa{background:#25d366;color:#063d1c}
@@ -100,13 +114,30 @@
   .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--green);color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;font-size:14px;opacity:0;transition:.25s;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.25)}
   .toast.show{transform:translateX(-50%) translateY(0);opacity:1}
   @media(max-width:560px){.lead-row{gap:8px}.lead-row input{min-width:100%}.lead-or{text-align:center;width:100%}}
+
+  /* ===== 向下滚动引导箭头 ===== */
+  .scroll-cue{display:flex;flex-direction:column;align-items:center;gap:0;margin:14px auto 0;background:none;border:none;color:#f8c221;cursor:pointer;font-weight:800;font-size:13px;line-height:1.3}
+  .scroll-cue .arrow{font-size:38px;line-height:1;animation:cue-bob 1.5s ease-in-out infinite}
+  .scroll-cue .ar{color:#e6d9a8;font-size:12px}
+  @keyframes cue-bob{0%,100%{transform:translateY(0);opacity:.85}50%{transform:translateY(9px);opacity:1}}
+  .down-arrow{display:flex;flex-direction:column;align-items:center;color:var(--red);font-weight:900;font-size:14px;margin:2px 0 4px}
+  .down-arrow .arrow{font-size:40px;line-height:1;animation:cue-bob 1.5s ease-in-out infinite}
+
+  /* ===== 分享图红框 + 点这里指示 ===== */
+  .pic-spot{position:relative;display:inline-block;max-width:100%}
+  .pic-spot .shot{cursor:pointer;border:3px solid var(--red)!important;border-radius:14px;box-shadow:0 0 0 5px rgba(217,45,32,.14),0 6px 18px rgba(0,0,0,.12);transition:transform .12s}
+  .pic-spot .shot:active{transform:scale(.98)}
+  .tap-flag{position:absolute;top:-14px;right:-10px;background:var(--red);color:#fff;font-weight:900;font-size:13px;line-height:1.25;padding:7px 12px;border-radius:10px;box-shadow:0 4px 12px rgba(217,45,32,.4);z-index:2;white-space:nowrap;text-align:center;pointer-events:none}
+  .tap-flag .ar{font-size:11px;opacity:.92;color:#fff}
+  .tap-flag:after{content:'';position:absolute;left:24px;bottom:-11px;border:6px solid transparent;border-top-color:var(--red)}
+  @media(max-width:640px){.tap-flag{right:0;top:-12px;font-size:12px}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
- {"@type":"WebPage","@id":"https://www.stwadd.com/expo.html#page","url":"https://www.stwadd.com/expo.html","name":"STWADD Christmas Gift — Tap, Follow, Share","description":"Trade show booth activity: follow STWADD social accounts, share the post, and choose a Christmas gift. Download the 2027 catalogue or chat on WhatsApp.","inLanguage":"en"},
+ {"@type":"WebPage","@id":"https://www.stwadd.com/expo.html#page","url":"https://www.stwadd.com/expo.html","name":"STWADD Christmas Gift — Share, Repost, Claim","description":"Trade show booth activity: forward the gift page and repost a STWADD video, then choose a Christmas gift. Download the 2027 catalogue or chat on WhatsApp.","inLanguage":"en"},
  {"@type":"FAQPage","@id":"https://www.stwadd.com/expo.html#faq","mainEntity":[
-  {"@type":"Question","name":"How do I claim a gift at the STWADD booth?","acceptedAnswer":{"@type":"Answer","text":"Scan the QR code or tap the NFC card to open this page, follow any ONE of our TikTok, Instagram or Facebook accounts, save the share image and post it with the hashtags, leave your email or WhatsApp to get a gift code. Then show the post and code to our booth staff to claim your gift."}},
-  {"@type":"Question","name":"Which gift can I choose?","acceptedAnswer":{"@type":"Answer","text":"After you follow and share, you can choose one of two gifts: Gift A is a festive Christmas surprise, or Gift B is a 2-in-1 stylus pen that works as a phone stand, touchscreen stylus and ballpoint pen, printed with our QR code."}},
+  {"@type":"Question","name":"How do I claim a gift at the STWADD booth?","acceptedAnswer":{"@type":"Answer","text":"Scan the QR code or tap the NFC card to open this page, tap Share this page to forward it to a friend or group, repost our TikTok video (or any video on our Instagram), leave your email or WhatsApp to get a gift code. Then show both shares and the code to our booth staff to claim your gift."}},
+  {"@type":"Question","name":"Which gift can I choose?","acceptedAnswer":{"@type":"Answer","text":"After you forward the page and repost the video, you can choose one of two gifts: Gift A is a festive Christmas surprise, or Gift B is a 2-in-1 stylus pen that works as a phone stand, touchscreen stylus and ballpoint pen, printed with our QR code."}},
   {"@type":"Question","name":"Where can I download the catalogue?","acceptedAnswer":{"@type":"Answer","text":"Tap the Download Catalogue button on this page. The 2027 Mugs, Tumblers and Bottles catalogue is a 58-page PDF with specifications and no price list."}},
   {"@type":"Question","name":"Can I contact STWADD on WhatsApp?","acceptedAnswer":{"@type":"Answer","text":"Yes. Tap the Chat on WhatsApp button to open a conversation with our sales team at +86 150 8822 8843."}}
  ]}
@@ -119,84 +150,101 @@
   <span class="snow" style="top:26px;left:8%">✦</span><span class="snow" style="top:90px;right:10%">❄</span><span class="snow" style="top:150px;left:16%">✦</span>
   <div class="logo"><img src="/images/stwadd-logo.png" alt="STWADD"></div>
   <span class="tag">AT OUR BOOTH · CHRISTMAS GIVEAWAY</span>
-  <h1>Tap · Follow · Share<br><em>Claim your gift</em></h1>
-  <p class="sub">You're at the STWADD booth. It takes 30 seconds — follow us, share the post, leave your contact, then pick a Christmas gift.</p>
+  <h1>Share · Repost<br><em>Claim your gift</em></h1>
+  <span class="ar">شارك الصفحة · أعد نشر الفيديو<br>احصل على هديتك</span>
+  <p class="sub">You're at the STWADD booth. Forward this page, repost our video, leave your contact — then pick a Christmas gift.</p>
+  <p class="ar">أنت في جناح STWADD. شارك هذه الصفحة، وأعد نشر الفيديو، واترك بياناتك — ثم اختر هدية عيد الميلاد.</p>
+  <button class="scroll-cue" id="scrollCue" type="button" aria-label="Scroll down to the share steps">
+    <span>SCROLL DOWN FOR THE STEPS</span>
+    <span class="ar">مرّر للأسفل للخطوات</span>
+    <span class="arrow">⬇</span>
+  </button>
 </div>
 
 <div class="wrap">
   <div class="steps">
-    <div class="card step"><div class="num">1</div><h3>Follow us</h3><p>Follow STWADD on any ONE of TikTok, Instagram or Facebook.</p></div>
-    <div class="card step"><div class="num">2</div><h3>Share the post</h3><p>Save the picture, post it, hashtag <b>#STWADD</b> and tag us.</p></div>
-    <div class="card step"><div class="num">3</div><h3>Leave contact</h3><p>Enter your email or WhatsApp, show the post to our staff, then pick a gift.</p></div>
+    <div class="card step"><div class="num">1</div><h3>Forward this page<span class="ar-h">شارك هذه الصفحة</span></h3><p>Tap <b>Share this page</b> below, send it to a friend or group.<span class="ar">اضغط على زر «مشاركة الصفحة» أدناه وأرسلها إلى صديق أو مجموعة.</span></p></div>
+    <div class="card step"><div class="num">2</div><h3>Repost our video<span class="ar-h">أعد نشر الفيديو</span></h3><p>Open &amp; repost the <b>STWADD TikTok video</b> (or any video on our Instagram).<span class="ar">افتح فيديو STWADD على تيك توك وأعد نشره (أو أي فيديو على إنستغرام).</span></p></div>
+    <div class="card step"><div class="num">3</div><h3>Leave contact<span class="ar-h">اترك بياناتك</span></h3><p>Enter your email or WhatsApp, show both shares to our staff, then pick a gift.<span class="ar">أدخل بريدك أو رقم واتساب، وأرِ الموظفين المشاركتين، ثم اختر هديتك.</span></p></div>
   </div>
 
-  <div class="sec">
-    <div class="sec-h"><span class="bar"></span><h2>Choose your Christmas gift</h2></div>
-    <p class="sec-note">Complete step 1 &amp; 2, leave your contact below, then take <b>one</b> of the two gifts — your choice.</p>
+  <div class="down-arrow" aria-hidden="true"><span>↓ START HERE · ابدأ من هنا</span><span class="arrow">⬇</span></div>
+
+  <div class="sec" id="shareSteps">
+    <div class="sec-h"><span class="bar"></span><h2>Step 1 · Share this page<span class="ar-h">الخطوة ١ · شارك هذه الصفحة</span></h2></div>
+    <p class="sec-note">Tap the button to forward this gift page to a friend or a group chat.<span class="ar">اضغط على الزر لإرسال صفحة الهدية إلى صديق أو مجموعة.</span></p>
+    <button class="btn share" id="sharePageBtn" type="button">↗ Share this page<span class="ar">مشاركة الصفحة</span></button>
+    <div class="sec-h" style="margin-top:26px"><span class="bar"></span><h2>Step 2 · Repost our video<span class="ar-h">الخطوة ٢ · أعد نشر الفيديو</span></h2></div>
+    <p class="sec-note">Open our TikTok video and repost it, or repost any video on our Instagram — one is enough.<span class="ar">افتح فيديو تيك توك وأعد نشره، أو أعد نشر أي فيديو على إنستغرام — يكفي واحد.</span></p>
+    <div class="socials">
+      <a class="soc tiktok" href="https://www.tiktok.com/@stwadd_industry/video/7595861666026376466" target="_blank" rel="noopener">♪ Repost our TikTok video</a>
+      <a class="soc instagram" href="https://www.instagram.com/stwaddindustry/" target="_blank" rel="noopener">◎ Our Instagram videos</a>
+    </div>
+
+    <div class="sec-h" style="margin-top:26px"><span class="bar"></span><h2>Choose your Christmas gift<span class="ar-h">اختر هدية عيد الميلاد</span></h2></div>
+    <p class="sec-note">Forward the page, repost the video, leave your contact below, then take <b>one</b> of the two gifts — your choice.<span class="ar">شارك الصفحة وأعد نشر الفيديو واترك بياناتك أدناه، ثم خذ هدية واحدة من الهديتين — حسب اختيارك.</span></p>
     <div class="gifts">
       <div class="gift pick">
         <span class="badge">GIFT A</span>
         <div class="ico">🎁</div>
-        <h3>Christmas Surprise</h3>
-        <p>A little festive gift from the STWADD team — a thank-you for stopping by.</p>
+        <h3>Christmas Surprise<span class="ar-h">مفاجأة عيد الميلاد</span></h3>
+        <p>A little festive gift from the STWADD team — a thank-you for stopping by.<span class="ar">هدية بسيطة من فريق STWADD — شكراً لزيارتكم.</span></p>
       </div>
       <div class="gift pick">
         <span class="badge">GIFT B</span>
         <div class="ico">🖊️</div>
-        <h3>2-in-1 Stylus Pen</h3>
-        <p>Phone stand + touchscreen stylus + ballpoint pen in one, printed with our QR code. Handy on the phone, handy at your desk.</p>
+        <h3>2-in-1 Stylus Pen<span class="ar-h">قلم لمسي ٢ في ١</span></h3>
+        <p>Phone stand + touchscreen stylus + ballpoint pen in one, printed with our QR code. Handy on the phone, handy at your desk.<span class="ar">حامل هاتف + قلم لمس + قلم حبر في قطعة واحدة، عليه رمز الاستجابة السريعة.</span></p>
       </div>
     </div>
 
     <div class="leadbox" id="leadBox">
-      <div class="lead-h">📝 Leave your contact to claim a gift</div>
-      <p class="lead-n">Enter at least one — we'll send your 2027 catalogue and quote. Staff will check this at the booth.</p>
+      <div class="lead-h">📝 Leave your contact to claim a gift<span class="ar-h">اترك بياناتك للحصول على الهدية</span></div>
+      <p class="lead-n">Enter your email or WhatsApp / phone number — we'll send the 2027 catalogue and quote. Then tap the green button: your email, number and gift code are filled into the WhatsApp message automatically — just press send. Show the code + sent message to our staff.<span class="ar">أدخل بريدك الإلكتروني أو رقم واتساب — سنرسل لك كتالوج ٢٠٢٧ والعرض. ثم اضغط الزر الأخضر: سيتم إدراج بريدك ورقمك ورمز هديتك تلقائياً في رسالة واتساب — فقط اضغط إرسال. أرِ الموظف الرمز والرسالة.</span></p>
       <div class="lead-row">
-        <input id="leadEmail" type="email" placeholder="Email address" autocomplete="email">
-        <span class="lead-or">or</span>
-        <input id="leadWa" type="tel" placeholder="WhatsApp number" autocomplete="tel">
+        <input id="leadEmail" type="email" placeholder="Email address (أدخل بريدك)" autocomplete="email">
+        <span class="lead-or">or / أو</span>
+        <input id="leadWa" type="tel" placeholder="WhatsApp / phone (with country code)" autocomplete="tel">
       </div>
-      <button class="lead-btn" id="leadBtn" type="button">Confirm &amp; get my gift code</button>
+      <button class="lead-btn" id="leadBtn" type="button">Confirm &amp; get my gift code<span class="ar">تأكيد والحصول على رمز هديتي</span></button>
       <div class="lead-result" id="leadResult" hidden>
         <div class="lead-code">Your gift code: <b id="leadCode">—</b></div>
-        <p>Show this code and your post to our staff to collect your gift.</p>
-        <a class="lead-wa" id="leadWaLink" href="#" target="_blank" rel="noopener">💬 Send my contact to sales on WhatsApp</a>
+        <p style="color:#b8860b;font-weight:700">⚠️ Not sent yet — tap the green button below. Your email + number + code are already typed in; just press send.<span class="ar">لم يتم الإرسال بعد — اضغط الزر الأخضر أدناه. بريدك ورقمك ورمزك مكتوبة مسبقاً، فقط اضغط إرسال.</span></p>
+        <a class="lead-wa" id="leadWaLink" href="#" target="_blank" rel="noopener">💬 Send my details on WhatsApp (required)<span class="ar">إرسال بياناتي عبر واتساب (مطلوب)</span></a>
       </div>
-    </div>
-  </div>
-
-  <div class="sec">
-    <div class="sec-h"><span class="bar"></span><h2>Follow us</h2></div>
-    <p class="sec-note">Follow any ONE of the three — that's enough for the gift check.</p>
-    <div class="socials">
-      <a class="soc tiktok" href="https://www.tiktok.com/@stwadd_industry" target="_blank" rel="noopener">♪ TikTok</a>
-      <a class="soc instagram" href="https://www.instagram.com/stwaddindustry/" target="_blank" rel="noopener">◎ Instagram</a>
-      <a class="soc facebook" href="https://www.facebook.com/profile.php?id=61586458786678" target="_blank" rel="noopener">f Facebook</a>
     </div>
   </div>
 
   <div class="sec">
     <div class="sec-h"><span class="bar"></span><h2>Grab the share picture</h2></div>
+    <p class="sec-note">Long-press to save, then repost it on TikTok or Instagram — or send it to a friend. Show our staff when you collect your gift.</p>
     <div class="card share-card">
-      <img class="shot" src="/images/expo-share.jpg" alt="STWADD Christmas share image">
+      <div class="pic-spot" id="sharePic">
+        <img class="shot" src="/images/expo-share.jpg" alt="STWADD Christmas share card">
+        <span class="tap-flag">👆 TAP THE PICTURE<span class="ar">اضغط على الصورة</span></span>
+      </div>
       <div>
-        <h3>Post it to get your gift</h3>
-        <p>Long-press the picture to save it, post it to any ONE of TikTok, Facebook or Instagram, then tag <b>@stwadd_industry</b> and use the hashtags. Show the post to our staff at the booth.</p>
-        <div class="copybox">
-          <code id="capText">Merry Christmas from STWADD! Great drinkware at the booth — tap the card to grab the 2027 catalogue. #STWADD #ChristmasGift #DrinkwareSupplier</code>
-          <button id="copyBtn" type="button">Copy</button>
-        </div>
+        <h3>Share this picture</h3>
+        <p>Long-press the picture to save it, then repost it on your TikTok or Instagram, or forward it to a friend. Show our staff at the booth — that's your step 2.</p>
         <a href="/images/expo-share.jpg" download style="display:inline-block;margin-top:12px;color:var(--green);font-weight:800;font-size:14px">↓ Download the picture</a>
-        <div class="hint">Can't post from this page? That's fine — save the picture and share it from your own app. We check the post at the booth, not this page.</div>
+        <div class="copybox" style="margin-top:14px">
+          <code id="captionText">Came across STWADD at Dubai Homelife Booth 5B212 🎁 Bluetooth speaker tumblers, magnetic wine glasses &amp; more. Forward this page + repost our video to claim a Christmas gift! #STWADD</code>
+          <button id="captionBtn" type="button">Copy caption</button>
+        </div>
+        <div class="hint">Can't repost from this page? That's fine — save the picture and share it from your own app. We check it at the booth, not this page.</div>
       </div>
     </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h"><span class="bar"></span><h2>How we check at the booth</h2></div>
     <div class="proof">
-      <h3>How we check at the booth</h3>
       <ol>
-        <li>You're following us on any ONE of TikTok, Instagram or Facebook.</li>
-        <li>Your post is live with <b>#STWADD</b> (and @stwadd if you can).</li>
-        <li>Leave your email or WhatsApp and show the gift code — then choose Gift A or Gift B.</li>
+        <li>You forwarded this gift page to a friend or group chat.</li>
+        <li>You reposted our TikTok video (or a video from our Instagram), or shared the picture above.</li>
+        <li>You show both to our staff with your gift code — then choose Gift A or Gift B.</li>
       </ol>
+      <p style="margin-top:12px;font-size:14px;color:var(--muted)">Showing the shares on your phone is enough — we don't need them to be public posts.</p>
     </div>
   </div>
 
@@ -222,32 +270,54 @@
 
   <div class="sec faq">
     <div class="sec-h"><span class="bar"></span><h2>Questions</h2></div>
-    <details><summary>How do I claim a gift?</summary><p>Follow our socials, share the picture with #STWADD, and show the post to our booth staff. Then pick Gift A or Gift B.</p></details>
+    <details><summary>How do I claim a gift?</summary><p>Forward this page to a friend or group, repost our TikTok video (or an Instagram video), leave your contact, then show both to our booth staff. Then pick Gift A or Gift B.</p></details>
     <details><summary>Can I pick both gifts?</summary><p>One gift per visitor — you choose either the Christmas surprise or the 2-in-1 stylus pen.</p></details>
     <details><summary>Does the catalogue have prices?</summary><p>No. It has 58 pages of specifications, MOQ and packing details. Send us the item numbers and we'll quote.</p></details>
-    <details><summary>I don't use all three social apps.</summary><p>No problem — follow just ONE of them, post with #STWADD on that app, and show it at the booth. That's all we check.</p></details>
+    <details><summary>The Share button doesn't work on my phone.</summary><p>No problem — copy the page link from your browser address bar and send it to a friend or group. Then repost the video and show our staff. That's all we check.</p></details>
   </div>
 </div>
 
 <div class="footer">© 2026 STWADD · Premium Houseware Supplier Since 2017 · <a href="/">www.stwadd.com</a></div>
-<div class="toast" id="toast">Caption copied ✓</div>
+<div class="toast" id="toast">Link copied ✓</div>
 
 <script>
 (function(){
-  var btn=document.getElementById('copyBtn'), toast=document.getElementById('toast');
-  function copy(){
-    var text=document.getElementById('capText').textContent.trim();
-    function done(){ toast.classList.add('show'); setTimeout(function(){toast.classList.remove('show')},1800); }
+  var toast=document.getElementById('toast');
+  function showToast(msg){ toast.textContent=msg; toast.classList.add('show'); setTimeout(function(){toast.classList.remove('show')},2000); }
+  // 转发此页：优先系统分享，失败/不支持则复制链接（不吞错，保证任何手机都有反馈）
+  function copyPageLink(){
+    var done=function(){ showToast('Page link copied ✓'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(location.href).then(done,fallback); }
+    else fallback();
+    function fallback(){
+      var ta=document.createElement('textarea'); ta.value=location.href; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ showToast('Copy the link from the address bar'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('sharePageBtn').addEventListener('click',function(){
+    var data={title:'STWADD Christmas Gift — Claim yours at the booth',text:'Forward this page and repost our video to claim a Christmas gift from STWADD at the booth.',url:location.href};
+    if(navigator.share){
+      navigator.share(data).catch(function(){ copyPageLink(); });
+    }else{
+      copyPageLink();
+    }
+  });
+
+  // 复制发帖文案
+  document.getElementById('captionBtn').addEventListener('click',function(){
+    var text=document.getElementById('captionText').textContent.trim();
+    var done=function(){ showToast('Caption copied ✓'); };
     if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done,fallback); }
     else fallback();
     function fallback(){
       var ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
       document.body.appendChild(ta); ta.select();
-      try{ document.execCommand('copy'); done(); }catch(e){}
+      try{ document.execCommand('copy'); done(); }catch(e){ showToast('Please copy the text manually'); }
       document.body.removeChild(ta);
     }
-  }
-  btn.addEventListener('click',copy);
+  });
 
   // 留资：邮箱或 WhatsApp 至少一个，生成礼品码给现场核验
   var leadBtn=document.getElementById('leadBtn');
@@ -255,7 +325,7 @@
     var email=document.getElementById('leadEmail').value.trim();
     var wa=document.getElementById('leadWa').value.trim();
     if(!email && !wa){
-      toast.textContent='Please enter your email or WhatsApp';
+      toast.textContent='Please enter your phone number or email';
       toast.classList.add('show'); setTimeout(function(){toast.classList.remove('show')},2000);
       return;
     }
@@ -263,12 +333,31 @@
     try{ localStorage.setItem('stwadd_expo_lead',JSON.stringify({email:email,wa:wa,code:code,time:new Date().toISOString()})); }catch(e){}
     document.getElementById('leadCode').textContent=code;
     document.getElementById('leadResult').hidden=false;
-    var msg='Hi STWADD, I am at your booth. My gift code is '+code+'. Please send the 2027 catalogue and a quote.';
-    if(email) msg+=' Email: '+email+'.';
-    if(wa) msg+=' WhatsApp: '+wa+'.';
+    var msg='Hi STWADD, I am at your booth.\nGift code: '+code+'\n';
+    if(email) msg+='Email: '+email+'\n';
+    if(wa) msg+='WhatsApp / Phone: '+wa+'\n';
+    msg+='\n--- STWADD · Premium Houseware Supplier ---\n';
+    msg+='Website: https://www.stwadd.com\n';
+    msg+='2027 Catalogue: https://www.stwadd.com/catalog-download.html\n';
+    msg+='Booth 5B212 · Dubai Homelife\n';
+    msg+='Come back anytime to browse & order.';
     document.getElementById('leadWaLink').href='https://wa.me/8615088228843?text='+encodeURIComponent(msg);
-    toast.textContent='Contact saved ✓';
+    toast.textContent='Code ready — now tap the green button to send ✓';
     toast.classList.add('show'); setTimeout(function(){toast.classList.remove('show')},1800);
+  });
+
+  // hero 向下箭头：滚到分享步骤区
+  var scrollCue=document.getElementById('scrollCue');
+  if(scrollCue) scrollCue.addEventListener('click',function(){
+    var target=document.getElementById('shareSteps');
+    if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+
+  // 分享图：点一下直接打开大图（手机可长按保存/转发）
+  var shareFig=document.getElementById('sharePic');
+  if(shareFig) shareFig.addEventListener('click',function(){
+    var img=shareFig.querySelector('img.shot');
+    if(img && img.src) window.open(img.src,'_blank');
   });
 })();
 </script>
