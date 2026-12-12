@@ -84,6 +84,7 @@
       <button data-f="unread">未读</button>
       <button data-f="drinkware">杯壶询盘</button>
       <button data-f="sourcing">采购请求</button>
+      <button data-f="newsletter">邮件订阅</button>
     </div>
     <main id="list"></main>
   </div>
@@ -109,7 +110,12 @@
   function isRead(id){ return readArr().indexOf(id) >= 0; }
   function markRead(id){ var a=readArr(); if(a.indexOf(id)<0){ a.push(id); localStorage.setItem("stw_inbox_read", JSON.stringify(a)); } }
   function unmark(id){ var a=readArr(); var i=a.indexOf(id); if(i>=0){ a.splice(i,1); localStorage.setItem("stw_inbox_read", JSON.stringify(a)); } }
-  function sourceOf(lead){ if(lead && lead.message && lead.message.indexOf("[SOURCING") >= 0) return "sourcing"; return "drinkware"; }
+  function sourceOf(lead){
+    if(!lead) return "drinkware";
+    if(lead.product_interest === "newsletter_subscribe" || (lead.message && lead.message.indexOf("Newsletter subscribe") >= 0)) return "newsletter";
+    if(lead.message && lead.message.indexOf("[SOURCING") >= 0) return "sourcing";
+    return "drinkware";
+  }
   function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); }
   function fmt(t){ try{ return new Date(t).toLocaleString("zh-CN"); }catch(e){ return String(t); } }
   function mb(bytes){ if(!bytes) return ""; return (bytes/1048576).toFixed(1)+" MB"; }
@@ -172,6 +178,7 @@
     var list = leads.filter(function(l){
       if(f==="unread") return !isRead(l.id);
       if(f==="sourcing") return sourceOf(l)==="sourcing";
+      if(f==="newsletter") return sourceOf(l)==="newsletter";
       if(f==="drinkware") return sourceOf(l)==="drinkware";
       return true;
     });
