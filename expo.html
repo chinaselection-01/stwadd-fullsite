@@ -72,6 +72,14 @@
   .lead-code b{font-size:20px;letter-spacing:1px}
   .lead-result p{font-size:13px;color:var(--muted);margin-bottom:10px}
   .lead-wa{display:inline-block;font-size:13px;font-weight:800;color:#063d1c;background:#25d366;border-radius:8px;padding:10px 14px;text-decoration:none}
+  .lead-actions{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+  .lead-act{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:2px;text-decoration:none;border:none;border-radius:10px;padding:13px 16px;font-weight:900;font-size:15px;cursor:pointer;width:100%;text-align:center;transition:transform .12s}
+  .lead-act:hover{transform:translateY(-2px)}
+  .lead-act .ar{font-size:13px;font-weight:600;opacity:.9}
+  .lead-act.mail{background:#1d4ed8;color:#fff}
+  .lead-act.wa{background:#25d366;color:#063d1c}
+  .lead-act.wx{background:#07c160;color:#fff}
+  .wx-id{font-size:13px;color:var(--green);font-weight:800;margin-top:8px;word-break:break-all;text-align:center}
   .socials{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
   @media(max-width:560px){.socials{grid-template-columns:1fr}}
   .soc{display:flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;border-radius:12px;padding:15px 12px;font-weight:800;font-size:15px;color:#fff;transition:transform .12s}
@@ -79,7 +87,7 @@
   .soc.tiktok{background:#111}
   .soc.instagram{background:linear-gradient(135deg,#f9ce34,#ee2a7b,#6228d7)}
   .soc.facebook{background:#1877f2}
-  .actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .actions{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
   @media(max-width:560px){.actions{grid-template-columns:1fr}}
   .btn{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;border-radius:12px;padding:16px 18px;font-weight:800;font-size:16px;transition:transform .12s}
   .btn.share{background:#0b2545;color:#fff;border:none;width:100%;cursor:pointer;font-size:18px;margin-bottom:12px;flex-direction:column;gap:2px}
@@ -87,7 +95,10 @@
   .btn.share:hover{transform:translateY(-2px)}
   .btn:hover{transform:translateY(-2px)}
   .btn.pdf{background:var(--green);color:#fff}
+  .btn.guide{background:#7c3aed;color:#fff}
   .btn.wa{background:#25d366;color:#063d1c}
+  .btn.mail{background:#1d4ed8;color:#fff}
+  .btn.wx{background:#07c160;color:#fff}
   .share-card{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:center}
   @media(max-width:640px){.share-card{grid-template-columns:1fr;text-align:center}}
   .share-card img.shot{width:100%;max-width:100%;height:auto;border-radius:12px;border:1px solid var(--border);display:block}
@@ -209,8 +220,13 @@
       <button class="lead-btn" id="leadBtn" type="button">Confirm &amp; get my gift code<span class="ar">تأكيد والحصول على رمز هديتي</span></button>
       <div class="lead-result" id="leadResult" hidden>
         <div class="lead-code">Your gift code: <b id="leadCode">—</b></div>
-        <p style="color:#b8860b;font-weight:700">⚠️ Not sent yet — tap the green button below. Your email + number + code are already typed in; just press send.<span class="ar">لم يتم الإرسال بعد — اضغط الزر الأخضر أدناه. بريدك ورقمك ورمزك مكتوبة مسبقاً، فقط اضغط إرسال.</span></p>
-        <a class="lead-wa" id="leadWaLink" href="#" target="_blank" rel="noopener">💬 Send my details on WhatsApp (required)<span class="ar">إرسال بياناتي عبر واتساب (مطلوب)</span></a>
+        <p style="color:#b8860b;font-weight:700">⚠️ Not sent yet — tap one of the buttons below. Your email + code are filled in automatically; just press send.<span class="ar">لم يتم الإرسال بعد — اضغط أحد الأزرار أدناه. بريدك ورمزك مكتوبان مسبقاً، فقط اضغط إرسال.</span></p>
+        <div class="lead-actions">
+          <a class="lead-act mail" id="leadMailLink" href="#" >📧 Send my details by email (recommended)<span class="ar">إرسال بياناتي بالبريد الإلكتروني (موصى به)</span></a>
+          <a class="lead-act wa" id="leadWaLink" href="#" target="_blank" rel="noopener">💬 Send my details on WhatsApp<span class="ar">إرسال بياناتي عبر واتساب</span></a>
+          <button class="lead-act wx" id="leadWxBtn" type="button">🟢 Add us on WeChat<span class="ar">أضفنا على WeChat</span></button>
+        </div>
+        <div class="wx-id" id="wxIdBox" hidden>WeChat ID: <b id="wxIdText">15088228843</b> — tap to copy</div>
       </div>
     </div>
   </div>
@@ -249,10 +265,14 @@
   </div>
 
   <div class="sec">
-    <div class="sec-h"><span class="bar"></span><h2>While you're here</h2></div>
+    <div class="sec-h"><span class="bar"></span><h2>Contact us / While you're here</h2></div>
+    <p class="sec-note">Left your email above? Tap "Email us directly" and it's filled into the message for you.</p>
     <div class="actions">
-      <a class="btn pdf" href="/catalog-download.html">📕 Download 2027 Catalogue</a>
+      <a class="btn mail" id="quickMailLink" href="#">📧 Email us directly</a>
       <a class="btn wa" href="https://wa.me/8615088228843?text=Hi%20STWADD%2C%20we%20met%20at%20your%20booth.%20Please%20send%20the%202027%20catalogue%20and%20a%20quote.">💬 Chat on WhatsApp</a>
+      <button class="btn wx" id="quickWxBtn" type="button">🟢 Add us on WeChat</button>
+      <a class="btn pdf" href="/catalog-download.html">📕 Download 2027 Catalogue</a>
+      <a class="btn guide" href="/a-pantone-color-matching-online-design-guide.html">🎨 Pantone Color + Design Guide</a>
     </div>
   </div>
 
@@ -319,6 +339,39 @@
     }
   });
 
+  // ==== 邮箱读取：留资输入框 > 上次留资记录 > 本页/全站订阅框存过的邮箱 ====
+  function savedEmail(){
+    var e=document.getElementById('leadEmail').value.trim();
+    if(e) return e;
+    try{ var j=JSON.parse(localStorage.getItem('stwadd_expo_lead')||'{}'); if(j.email) return j.email.trim(); }catch(x){}
+    try{ var n=localStorage.getItem('stwadd_newsletter_email_v1'); if(n) return n.trim(); }catch(x){}
+    return '';
+  }
+  var SALES_EMAIL='bob@stwadd.com';
+  var WX_ID='15088228843'; // 微信号：老板给号后只改这里
+
+  // 通用：构造发给销售的消息（带邮箱，电话可不填）
+  function buildMsg(code,email){
+    var msg='Hi STWADD, I am at your booth.\n';
+    if(code) msg+='Gift code: '+code+'\n';
+    if(email) msg+='Email: '+email+'\n';
+    msg+='\nPlease send the 2027 catalogue and a quote.\n';
+    msg+='--- STWADD · Premium Houseware Supplier ---\n';
+    msg+='Website: https://www.stwadd.com\n';
+    msg+='2027 Catalogue: https://www.stwadd.com/catalog-download.html\n';
+    msg+='Booth 5B212 · Dubai Homelife\n';
+    return msg;
+  }
+  function setMailLink(el,code,email){
+    if(!el) return;
+    var subject='Trade show enquiry from STWADD booth'+(code?' · '+code:'');
+    el.href='mailto:'+SALES_EMAIL+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(buildMsg(code,email));
+  }
+
+  // 页面加载就先按已存邮箱把两个“邮件直发”按钮备好（页脚订阅过也能直接发）
+  setMailLink(document.getElementById('quickMailLink'),'',savedEmail());
+  setMailLink(document.getElementById('leadMailLink'),'',savedEmail());
+
   // 留资：邮箱或 WhatsApp 至少一个，生成礼品码给现场核验
   var leadBtn=document.getElementById('leadBtn');
   leadBtn.addEventListener('click',function(){
@@ -333,18 +386,32 @@
     try{ localStorage.setItem('stwadd_expo_lead',JSON.stringify({email:email,wa:wa,code:code,time:new Date().toISOString()})); }catch(e){}
     document.getElementById('leadCode').textContent=code;
     document.getElementById('leadResult').hidden=false;
-    var msg='Hi STWADD, I am at your booth.\nGift code: '+code+'\n';
-    if(email) msg+='Email: '+email+'\n';
-    if(wa) msg+='WhatsApp / Phone: '+wa+'\n';
-    msg+='\n--- STWADD · Premium Houseware Supplier ---\n';
-    msg+='Website: https://www.stwadd.com\n';
-    msg+='2027 Catalogue: https://www.stwadd.com/catalog-download.html\n';
-    msg+='Booth 5B212 · Dubai Homelife\n';
-    msg+='Come back anytime to browse & order.';
-    document.getElementById('leadWaLink').href='https://wa.me/8615088228843?text='+encodeURIComponent(msg);
-    toast.textContent='Code ready — now tap the green button to send ✓';
+    // 三个渠道：邮件（带邮箱）、WhatsApp、WeChat —— 统一用当前邮箱
+    setMailLink(document.getElementById('leadMailLink'),code,email);
+    setMailLink(document.getElementById('quickMailLink'),code,email);
+    document.getElementById('leadWaLink').href='https://wa.me/8615088228843?text='+encodeURIComponent(buildMsg(code,email));
+    toast.textContent='Code ready — tap a button below to send ✓';
     toast.classList.add('show'); setTimeout(function(){toast.classList.remove('show')},1800);
   });
+
+  // WeChat：点一下显示微信号并复制到剪贴板
+  function bindWx(btnId,boxId){
+    var b=document.getElementById(btnId), box=document.getElementById(boxId);
+    if(!b) return;
+    b.addEventListener('click',function(){
+      if(box) box.hidden=false;
+      var done=function(){ showToast('WeChat ID copied: '+WX_ID); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(WX_ID).then(done,function(){ showToast('WeChat ID: '+WX_ID); });
+      }else{
+        var ta=document.createElement('textarea'); ta.value=WX_ID; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ showToast('WeChat ID: '+WX_ID); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+  bindWx('leadWxBtn','wxIdBox');
+  bindWx('quickWxBtn',null);
 
   // hero 向下箭头：滚到分享步骤区
   var scrollCue=document.getElementById('scrollCue');
