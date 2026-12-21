@@ -270,20 +270,28 @@
     {
       "slug": "patent-safe-oem-designs-for-branded-drinkware",
       "title": "Stanley and Owala Lookalikes: How to Get a Similar Look Without Infringing Patents",
-      "meta_desc": "Copying the shape of a bestselling bottle can get your shipment seized. How to brief a factory on a patent-safe OEM design that still looks premium.",
+      "meta_desc": "Copying a bestselling bottle can get your shipment seized. Design vs utility patent, how to brief a patent-safe OEM design, and 8 clauses for your purchase order.",
       "angle": "解释设计专利与实用专利的区别，说明为什么改一点仍可能侵权（整体视觉印象 test）；给替代设计方向（比例、盖型、把手、纹理、颜色分布）；要求工厂提供 FTO 声明；提醒在售产品也可能已被注册。",
       "faq": [
         [
           "Can I sell a bottle that looks like a Stanley or Owala?",
-          "Not if the design copies protected features. Even a simplified version can infringe if the overall visual impression is substantially similar, and a cheap-looking clone damages your brand as well as exposing you legally. The safe route is to brief the factory on the look you want while explicitly avoiding the protected features."
+          "Not if the design copies protected features. Even a simplified version can infringe if the overall visual impression is substantially similar to the patented design, and a cheap-looking clone damages your brand as well as exposing you legally. The safe route is to brief the factory on the look you want while explicitly avoiding the protected features, and to document that avoidance in writing before the tool is cut."
         ],
         [
           "What does a patent-safe OEM design mean in practice?",
-          "It means the factory designs around the patented features rather than copying them: different proportions, different lid structure, different handle geometry, different surface texture or a distinct silhouette. A capable factory will produce something that reads as premium in your market without replicating a competitor's registered design."
+          "It means the factory designs around the protected features rather than copying them: different proportions, a different handle architecture, a different closure structure, a different surface texture or a distinct silhouette. It also means you can evidence it: a knockout search result, a signed freedom-to-operate statement, the designer's identity and the patent numbers searched, all attached to the purchase order. A capable factory will produce that file confidently. One that has never seen a search result is telling you something."
         ],
         [
           "Should I ask the factory for a Freedom to Operate statement?",
-          "Yes, and get it in writing before tooling. A factory that has genuinely designed around the patents will confirm it confidently. If they refuse or say it is unnecessary, that is a signal to choose another supplier rather than proceed."
+          "Yes, and get it in writing before tooling. A factory that has genuinely designed around the patents will confirm it confidently and attach the search it relied on. If they refuse, or say it is unnecessary, that is a signal to choose another supplier rather than proceed. Be clear on what the statement is: a contractual representation by the factory, not a legal opinion, and not a defence in court against the brand owner. Its value is the claim it gives you against the factory if the position was misrepresented."
+        ],
+        [
+          "The factory says it owns a design patent for this shape. Is that enough?",
+          "It is not enough, and it may be a warning. A PRC design patent has effect in China only, so it does not protect you in the United States or the EU, where the relevant rights are held by others. And if the patent was filed after the shape was already on the market under another brand, it may have been obtained by copying, which is treated as an abnormal filing and can be invalidated. Ask for the filing date, the designer named on it, and the patent evaluation report available under PRC Patent Law Article 66."
+        ],
+        [
+          "I already ordered from a ready-mould supplier before reading this. What should I do now?",
+          "Triage it in this order. First, check whether the shipped shape matches a design you can find in the registers, using the brand name of the product you were copying. Second, check your own packaging and listing copy for any third-party mark, name or crest, because trade mark exposure is easier to fix than patent exposure and it is the part most likely to get you a platform complaint this month. Third, if the shape is genuinely close, get a professional search before you take a second shipment rather than after, and talk to the factory about a redesign of the affected parts rather than a redesign of the whole programme. A single container is a far smaller loss than a second one, and it is the last one before you have scale."
         ]
       ],
       "opening": "The bestselling bottle on the market is protected, and the shape you liked is probably covered by a design or utility patent. Copying it can get your shipment seized or your brand sued. The alternative is not to abandon the look, but to brief the factory differently."
