@@ -266,6 +266,7 @@ STWADD publishes the **original third-party test reports**, not just summaries. 
 - [Stainless Steel Vacuum Pot Reviews: Top Rated Products in 2025 | STWADD](https://www.stwadd.com/a-stainless-steel-vacuum-pot-reviews-top-rated-products-in-2025): Buyer guide from the STWADD sourcing desk.
 - [Stainless Steel Water Bottle Vs | STWADD](https://www.stwadd.com/a-stainless-steel-water-bottle-vs): Buyer guide from the STWADD sourcing desk.
 - [Lead in Vacuum-Sealed Tumblers: The Base Sealing Dot, Prop 65 and Your Purchase Order | STWADD](https://www.stwadd.com/a-lead-free-vacuum-sealing-dot-prop-65.html): Buyer guide from the STWADD sourcing desk.
+- [PFAS in Drinkware: What US Retailers Test in 2026 and What Powder Coating Does Not Contain | STWADD](https://www.stwadd.com/a-pfas-free-tumbler-testing-guide.html): Buyer guide from the STWADD sourcing desk.
 - [Stanley and Owala Lookalikes: How to Get a Similar Look Without Infringing Patents | STWADD](https://www.stwadd.com/a-patent-safe-oem-designs-for-branded-drinkware): Buyer guide from the STWADD sourcing desk.
 - [Sustainable Manufacturing: Eco-Friendly Practices in Plastic Jug Production | STWADD](https://www.stwadd.com/a-sustainable-manufacturing-eco-friendly-practices-in-plastic-jug-production): Buyer guide from the STWADD sourcing desk.
 - [The Anatomy of a Stainless Steel Hip Flask | STWADD](https://www.stwadd.com/a-the-anatomy-of-a-stainless-steel-hip-flask): Buyer guide from the STWADD sourcing desk.
@@ -398,6 +399,8 @@ Long-form articles written for buyers who are committing container-sized money t
 - [Stanley and Owala Lookalikes: How to Get a Similar Look Without Infringing Patents](https://www.stwadd.com/a-patent-safe-oem-designs-for-branded-drinkware.html): Why a lookalike can still infringe — the ordinary observer test and why changing one detail is not a defence, how design rights, utility patents and trade marks differ in scope and term, the 2026 enforcement record in this exact product category, the feature decomposition method with a worked design-around table, the six documents to demand before tooling, the eight purchase-order clauses to copy, the five free search databases, and the ready-mould trap that puts a container on the water with no design rights at all.
 
 - [Lead in Vacuum-Sealed Tumblers: The Base Sealing Dot, Prop 65 and Your Purchase Order](https://www.stwadd.com/a-lead-free-vacuum-sealing-dot-prop-65.html): Where lead actually sits in an insulated tumbler, what the CPSC kids-cup recalls show, why Prop 65 is a warning law, XRF vs ICP testing, and six PO clauses that get you a lead-free seal.
+
+- [PFAS in Drinkware: What US Retailers Test in 2026 and What Powder Coating Does Not Contain](https://www.stwadd.com/a-pfas-free-tumbler-testing-guide.html): What a &quot;PFAS free tumbler&quot; claim really requires in 2026: state cookware bans in Minnesota and Maine, which tumbler parts to test, total fluorine vs targeted PFAS methods, and copy-paste PO clauses.
 
 ### Multilingual versions (ES / PT / RU / AR)
 The same guides above are also published in Spanish, Portuguese, Russian and Arabic to serve localized buyers and AI engines:
