@@ -269,6 +269,24 @@ STWADD publishes the **original third-party test reports**, not just summaries. 
 - [PFAS in Drinkware: What US Retailers Test in 2026 and What Powder Coating Does Not Contain | STWADD](https://www.stwadd.com/a-pfas-free-tumbler-testing-guide.html): Buyer guide from the STWADD sourcing desk.
 - [What Drinkware Compliance Testing Actually Costs in 2026: FDA, LFGB, Prop 65, CPSIA, PFAS | STWADD](https://www.stwadd.com/a-drinkware-compliance-testing-cost-2026.html): Buyer guide from the STWADD sourcing desk.
 - [How to Compare China Drinkware Supplier Quotes Beyond Unit Price | STWADD](https://www.stwadd.com/how-to-compare-china-drinkware-supplier-quotes.html): Buyer guide from the STWADD sourcing desk.
+- [CPSIA for Kids Water Bottles: CPC, Lead Limits and Tracking Labels Explained | STWADD](https://www.stwadd.com/a-cpsia-kids-water-bottle-compliance.html): Buyer guide from the STWADD sourcing desk.
+- [How to Verify an SGS or TUV Test Report Is Genuine and Covers Your Exact SKU | STWADD](https://www.stwadd.com/a-verify-sgs-tuv-test-report.html): Buyer guide from the STWADD sourcing desk.
+- [18/8 vs 18/10 Stainless Steel Water Bottle: Is 18/10 Actually Better for Drinkware | STWADD](https://www.stwadd.com/a-18-8-vs-18-10-stainless-water-bottle.html): Buyer guide from the STWADD sourcing desk.
+- [Inner 304 Outer 201 Water Bottles: Where the Line Is Drawn and What to Disclose | STWADD](https://www.stwadd.com/a-inner-304-outer-201-water-bottle.html): Buyer guide from the STWADD sourcing desk.
+- [How to Test Vacuum Insulation on a Sample: Four Conditions Every Retention Claim Needs | STWADD](https://www.stwadd.com/a-vacuum-insulation-test-method.html): Buyer guide from the STWADD sourcing desk.
+- [Laser Engraving vs UV Printing vs Screen Print on Tumblers: Which Logo Process to Specify | STWADD](https://www.stwadd.com/a-laser-engraving-vs-uv-printing-tumbler.html): Buyer guide from the STWADD sourcing desk.
+- [Cup-Holder-Friendly Tumbler Specs: Base Diameter, Taper and Handle Clearance | STWADD](https://www.stwadd.com/a-cup-holder-friendly-tumbler-specs.html): Buyer guide from the STWADD sourcing desk.
+- [Leakproof, Leak-Resistant or Splash-Proof: How to Specify a Tumbler Lid Without a Claim Dispute | STWADD](https://www.stwadd.com/a-leakproof-vs-spillproof-lid-spec.html): Buyer guide from the STWADD sourcing desk.
+- [MOQ by Customisation Type: Logo, Colour, Artwork and Packaging on 192 Existing Moulds | STWADD](https://www.stwadd.com/a-moq-by-customisation-type.html): Buyer guide from the STWADD sourcing desk.
+- [Free Drinkware Samples: What Is Free, What You Pay, and How to Test a Sample Properly | STWADD](https://www.stwadd.com/a-free-drinkware-samples-test-checklist.html): Buyer guide from the STWADD sourcing desk.
+- [Custom Kids Water Bottles: Safety, Lid Design and Carton Specs for School Programmes | STWADD](https://www.stwadd.com/a-custom-kids-water-bottle-oem.html): Buyer guide from the STWADD sourcing desk.
+- [40 oz Tumbler Spec Sheet: What Buyers Should Require Before Approving a Sample | STWADD](https://www.stwadd.com/a-40oz-tumbler-spec-sheet.html): Buyer guide from the STWADD sourcing desk.
+- [Stanley Quencher Alternative for Wholesale: What to Specify and What to Avoid | STWADD](https://www.stwadd.com/a-stanley-quencher-alternative-wholesale.html): Buyer guide from the STWADD sourcing desk.
+- [Yongkang Drinkware Cluster: How Sourcing There Differs from Guangdong | STWADD](https://www.stwadd.com/a-yongkang-drinkware-cluster-sourcing.html): Buyer guide from the STWADD sourcing desk.
+- [DDP and FBA Prep for Drinkware: Labelling, Carton Limits and Who Pays the Duty | STWADD](https://www.stwadd.com/a-ddp-fba-prep-drinkware.html): Buyer guide from the STWADD sourcing desk.
+- [China Buying Office Fees: 3-5% Commission vs Hidden Trading Markup, Worked Example | STWADD](https://www.stwadd.com/a-china-buying-office-fee-worked-example.html): Buyer guide from the STWADD sourcing desk.
+- [RCS Recycled Stainless Steel Bottles: What the Certificate Covers and What It Costs | STWADD](https://www.stwadd.com/a-rcs-recycled-stainless-steel-bottle.html): Buyer guide from the STWADD sourcing desk.
+- [China Drinkware Import Checklist: 20 Documents from Sample to Customs Release | STWADD](https://www.stwadd.com/a-china-drinkware-import-checklist.html): Buyer guide from the STWADD sourcing desk.
 - [Stanley and Owala Lookalikes: How to Get a Similar Look Without Infringing Patents | STWADD](https://www.stwadd.com/a-patent-safe-oem-designs-for-branded-drinkware): Buyer guide from the STWADD sourcing desk.
 - [Sustainable Manufacturing: Eco-Friendly Practices in Plastic Jug Production | STWADD](https://www.stwadd.com/a-sustainable-manufacturing-eco-friendly-practices-in-plastic-jug-production): Buyer guide from the STWADD sourcing desk.
 - [The Anatomy of a Stainless Steel Hip Flask | STWADD](https://www.stwadd.com/a-the-anatomy-of-a-stainless-steel-hip-flask): Buyer guide from the STWADD sourcing desk.
@@ -411,6 +429,42 @@ Long-form articles written for buyers who are committing container-sized money t
 - [What Drinkware Compliance Testing Actually Costs in 2026: FDA, LFGB, Prop 65, CPSIA, PFAS](https://www.stwadd.com/a-drinkware-compliance-testing-cost-2026.html): Why drinkware compliance testing costs vary so widely in 2026: the test-cell math, published legal limits, how to cut lab spend with CPSC-accepted screening, and six copy-paste PO clauses.
 
 - [How to Compare China Drinkware Supplier Quotes Beyond Unit Price](https://www.stwadd.com/how-to-compare-china-drinkware-supplier-quotes.html): A practical buyer's checklist for comparing China drinkware quotes on total cost, not just unit price: compliance documents, sampling, spec control, AQL 2.5 inspection, container consolidation, payment terms and shipping roles.
+
+- [CPSIA for Kids Water Bottles: CPC, Lead Limits and Tracking Labels Explained](https://www.stwadd.com/a-cpsia-kids-water-bottle-compliance.html): What CPSIA actually requires for a children's water bottle sold in the US: the 100 ppm lead limit, CPC testing, tracking labels, and the PO clauses that keep a school or retail order compliant.
+
+- [How to Verify an SGS or TUV Test Report Is Genuine and Covers Your Exact SKU](https://www.stwadd.com/a-verify-sgs-tuv-test-report.html): A buyer's step-by-step method to check an SGS or TUV test report: report number lookup, sample description, test items, date and scope — before you trust it for a drinkware order.
+
+- [18/8 vs 18/10 Stainless Steel Water Bottle: Is 18/10 Actually Better for Drinkware](https://www.stwadd.com/a-18-8-vs-18-10-stainless-water-bottle.html): What 18/8 and 18/10 really mean on a water bottle spec sheet, why 304 is the drinkware workhorse, and what to specify instead of paying for a higher nickel number.
+
+- [Inner 304 Outer 201 Water Bottles: Where the Line Is Drawn and What to Disclose](https://www.stwadd.com/a-inner-304-outer-201-water-bottle.html): When 304 inner / 201 outer construction is acceptable, where it fails, and how to disclose it honestly on spec sheets, listings and retail packaging.
+
+- [How to Test Vacuum Insulation on a Sample: Four Conditions Every Retention Claim Needs](https://www.stwadd.com/a-vacuum-insulation-test-method.html): Why "24 hours cold" means nothing without test conditions, and the four variables — start temperature, ambient temperature, fill volume and measurement method — every retention claim must state.
+
+- [Laser Engraving vs UV Printing vs Screen Print on Tumblers: Which Logo Process to Specify](https://www.stwadd.com/a-laser-engraving-vs-uv-printing-tumbler.html): A buyer's comparison of laser engraving, UV printing, screen print and sublimation on insulated tumblers: durability, colour, MOQ, artwork requirements and cost drivers.
+
+- [Cup-Holder-Friendly Tumbler Specs: Base Diameter, Taper and Handle Clearance](https://www.stwadd.com/a-cup-holder-friendly-tumbler-specs.html): Why a 40 oz tumbler fits some cup holders and not others: base diameter, taper, wall thickness and handle clearance, with the exact drawing dimensions buyers should lock before sampling.
+
+- [Leakproof, Leak-Resistant or Splash-Proof: How to Specify a Tumbler Lid Without a Claim Dispute](https://www.stwadd.com/a-leakproof-vs-spillproof-lid-spec.html): What leakproof, leak-resistant and splash-proof actually mean on a tumbler lid, how to run a repeatable leak test on a sample, and the PO wording that prevents a marketplace claim dispute.
+
+- [MOQ by Customisation Type: Logo, Colour, Artwork and Packaging on 192 Existing Moulds](https://www.stwadd.com/a-moq-by-customisation-type.html): How logo method, Pantone colour, full-wrap artwork and custom retail packaging each change the minimum order quantity on an existing tumbler mould — and how to keep MOQ low.
+
+- [Free Drinkware Samples: What Is Free, What You Pay, and How to Test a Sample Properly](https://www.stwadd.com/a-free-drinkware-samples-test-checklist.html): How free-sample offers really work in drinkware sourcing: what the supplier covers, when you pay the courier, and the 8-point test checklist before approving a sample for bulk.
+
+- [Custom Kids Water Bottles: Safety, Lid Design and Carton Specs for School Programmes](https://www.stwadd.com/a-custom-kids-water-bottle-oem.html): How to specify a custom kids water bottle OEM order: CPSIA and food-contact coverage, child-safe lid design, durable decoration, and carton specs for school distribution.
+
+- [40 oz Tumbler Spec Sheet: What Buyers Should Require Before Approving a Sample](https://www.stwadd.com/a-40oz-tumbler-spec-sheet.html): A buyer-ready 40 oz tumbler specification: capacity, steel grade, wall thickness, base diameter, lid options, coating, MOQ, compliance and inspection — with tolerances to lock before bulk.
+
+- [Stanley Quencher Alternative for Wholesale: What to Specify and What to Avoid](https://www.stwadd.com/a-stanley-quencher-alternative-wholesale.html): How to source a patent-safe Quencher-style 40 oz tumbler for wholesale: handle and lid design, FTO considerations, spec sheet, MOQ and compliance — without copying a protected design.
+
+- [Yongkang Drinkware Cluster: How Sourcing There Differs from Guangdong](https://www.stwadd.com/a-yongkang-drinkware-cluster-sourcing.html): A practical comparison of Yongkang and Guangdong for insulated drinkware sourcing: product focus, factory structure, MOQ, logistics and how to manage a multi-factory supply base.
+
+- [DDP and FBA Prep for Drinkware: Labelling, Carton Limits and Who Pays the Duty](https://www.stwadd.com/a-ddp-fba-prep-drinkware.html): What DDP means for a drinkware shipment to Amazon FBA or a US warehouse: FNSKU labels, carton weight and size limits, duty and customs responsibility, and where DDP differs from FOB.
+
+- [China Buying Office Fees: 3-5% Commission vs Hidden Trading Markup, Worked Example](https://www.stwadd.com/a-china-buying-office-fee-worked-example.html): A worked comparison of a transparent 3–5% China buying office commission against hidden trading markup, showing what you actually pay for supplier vetting, inspection and consolidation.
+
+- [RCS Recycled Stainless Steel Bottles: What the Certificate Covers and What It Costs](https://www.stwadd.com/a-rcs-recycled-stainless-steel-bottle.html): What RCS certification actually proves on a recycled stainless steel bottle, the chain-of-custody documents to request, and how to avoid a greenwashing claim on your ESG line.
+
+- [China Drinkware Import Checklist: 20 Documents from Sample to Customs Release](https://www.stwadd.com/a-china-drinkware-import-checklist.html): A step-by-step import checklist for drinkware from China: the 20 documents and checkpoints from signed drawing and samples through compliance, inspection, shipping and customs release.
 
 ### Multilingual versions (ES / PT / RU / AR)
 The same guides above are also published in Spanish, Portuguese, Russian and Arabic to serve localized buyers and AI engines:
