@@ -536,6 +536,25 @@ ul { list-style: none; }
   filter: drop-shadow(0 20px 40px rgba(0,0,0,.15));
   animation: float 6s ease-in-out infinite;
 }
+/* Hero 4-image carousel */
+.hero-slider { position: relative; width: 100%; max-width: 480px; aspect-ratio: 1 / 1; margin-left: auto;
+  background: #fff; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,.16); overflow: hidden; }
+.hero-slide { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  opacity: 0; transition: opacity .6s ease; pointer-events: none; }
+.hero-slide.active { opacity: 1; pointer-events: auto; }
+.hero-slide img { width: 100%; height: 100%; object-fit: contain; max-height: none; animation: none; filter: none; background: #fff; }
+.hero-slide .cap { position: absolute; top: 16px; left: 16px; background: rgba(20,54,76,.78); color: #fff;
+  font-size: .82rem; font-weight: 600; padding: 6px 14px; border-radius: 999px; letter-spacing: .02em; }
+.hero-slider .nav { position: absolute; top: 50%; transform: translateY(-50%); width: 36px; height: 36px;
+  border: 0; border-radius: 50%; background: rgba(255,255,255,.92); color: #144a68; font-size: 1.3rem;
+  line-height: 1; cursor: pointer; box-shadow: 0 2px 10px rgba(0,0,0,.15); opacity: 0; transition: opacity .2s; z-index: 3; }
+.hero-slider:hover .nav { opacity: 1; }
+.hero-slider .nav.prev { left: 12px; }
+.hero-slider .nav.next { right: 12px; }
+.hero-dots { position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%); display: flex; gap: 8px; z-index: 3; }
+.hero-dots button { width: 9px; height: 9px; border: 0; border-radius: 50%; background: rgba(0,0,0,.28);
+  padding: 0; cursor: pointer; transition: background .2s, transform .2s; }
+.hero-dots button.active { background: #144a68; transform: scale(1.3); }
 @keyframes float {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-15px); }
@@ -949,14 +968,30 @@ ul { list-style: none; }
       </div>
     </div>
     <div class="hero-image">
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;max-height:480px;">
-        <img src="/product-images/720ml-double-wall-stainless-steel-tumbler-wholesale-oem-factory.png" alt="720ml double-wall stainless steel tumbler, new arrival" style="border-radius:16px;width:100%;height:100%;object-fit:contain;background:#fff;box-shadow:0 20px 40px rgba(0,0,0,.15);"
-             onerror="this.style.display='none'">
-        <div style="display:flex;flex-direction:column;gap:12px;">
-          <img src="/product-images/800ml-cycling-sport-flask-stainless-steel-wholesale-oem.jpeg" alt="800ml 304 stainless steel cycling sport flask, new arrival" style="border-radius:16px;width:100%;height:100%;object-fit:contain;background:#fff;box-shadow:0 16px 32px rgba(0,0,0,.12);"
-               onerror="this.style.display='none'">
-          <img src="/product-images/360ml-milk-coffee-cup-stainless-steel-thermal-wholesale-factory.png" alt="360ml stainless steel milk coffee tumbler, new arrival" style="border-radius:16px;width:100%;height:100%;object-fit:contain;background:#fff;box-shadow:0 16px 32px rgba(0,0,0,.12);"
-               onerror="this.style.display='none'">
+      <div class="hero-slider" id="heroSlider" aria-label="Featured drinkware products">
+        <div class="hero-slide active">
+          <img src="/images/hero-bluetooth-speaker-tumbler.png" alt="20 oz stainless steel tumbler with built-in Bluetooth speaker, OEM/ODM" width="800" height="800">
+          <span class="cap">Bluetooth Speaker Tumbler</span>
+        </div>
+        <div class="hero-slide">
+          <img src="/images/hero-magnetic-wine-glass.jpg" alt="Magnetic detachable stem stainless steel wine glass, 2-in-1 insulated goblet" width="1200" height="1200">
+          <span class="cap">Magnetic Wine Glass</span>
+        </div>
+        <div class="hero-slide">
+          <img src="/images/hero-carry-handle-insulated-bottles.jpg" alt="Carry-handle insulated stainless steel water bottles in four colours" width="1056" height="872">
+          <span class="cap">Carry-Handle Bottles</span>
+        </div>
+        <div class="hero-slide">
+          <img src="/images/hero-insulated-bottle-collection.jpg" alt="Full collection of insulated stainless steel water bottles and flip-top flasks" width="1066" height="938">
+          <span class="cap">Insulated Bottle Range</span>
+        </div>
+        <button class="nav prev" type="button" aria-label="Previous slide">&#8249;</button>
+        <button class="nav next" type="button" aria-label="Next slide">&#8250;</button>
+        <div class="hero-dots" role="tablist" aria-label="Choose slide">
+          <button type="button" class="active" data-i="0" aria-label="Slide 1"></button>
+          <button type="button" data-i="1" aria-label="Slide 2"></button>
+          <button type="button" data-i="2" aria-label="Slide 3"></button>
+          <button type="button" data-i="3" aria-label="Slide 4"></button>
         </div>
       </div>
     </div>
@@ -1604,9 +1639,9 @@ ul { list-style: none; }
         <h4>Contact Us</h4>
         <p>📍 No. 138-1, Shifang East Road, Industrial Function Zone (Huku),<br>&nbsp;&nbsp;&nbsp;&nbsp;Yongkang City, Zhejiang Province, China</p>
         <p>👤 Contact Person: BOB</p>
-        <p>📞 TEL: <a href="tel:+8615088288843">+86 150 8822 8843</a></p>
+        <p>📞 TEL: <a href="tel:+8615088228843">+86 150 8822 8843</a></p>
         <p>📧 E-Mail: <a href="mailto:bob@stwadd.com">bob@stwadd.com</a></p>
-        <p>💬 WhatsApp: <a href="https://wa.me/8615088288843">+86 150 8822 8843</a></p>
+        <p>💬 WhatsApp: <a href="https://wa.me/8615088228843">+86 150 8822 8843</a></p>
         <div class="footer-social">
           <a href="#">in</a>
           <a href="#">f</a>
@@ -1628,8 +1663,8 @@ ul { list-style: none; }
 <!-- ═══ FLOATING BUTTONS ═══ -->
 <div class="float-btns">
   <a href="mailto:bob@stwadd.com" title="Email Us" class="fb-email">✉</a>
-  <a href="https://wa.me/8615088288843" title="WhatsApp" class="fb-wa" target="_blank">💬</a>
-  <a href="tel:+8615088288843" title="Call Us" class="fb-phone">📞</a>
+  <a href="https://wa.me/8615088228843" title="WhatsApp" class="fb-wa" target="_blank">💬</a>
+  <a href="tel:+8615088228843" title="Call Us" class="fb-phone">📞</a>
 </div>
 
 <!-- ═══ FAQ TOGGLE JS ═══ -->
@@ -1676,6 +1711,29 @@ __siteSDK__.init();
 s = d.getElementsByTagName('script')[0];
 s.parentNode.insertBefore(j, s);
 })(window, document, '__siteSDK__');
+</script>
+<!-- ═══ Hero 4-image carousel ═══ -->
+<script>
+(function(){
+  var box=document.getElementById('heroSlider'); if(!box) return;
+  var slides=box.querySelectorAll('.hero-slide'), dots=box.querySelectorAll('.hero-dots button');
+  var i=0, timer=null, delay=4500;
+  function show(n){ i=(n+slides.length)%slides.length;
+    for(var k=0;k<slides.length;k++) slides[k].classList.toggle('active',k===i);
+    for(var k=0;k<dots.length;k++) dots[k].classList.toggle('active',k===i);
+  }
+  function play(){ stop(); timer=setInterval(function(){ show(i+1); }, delay); }
+  function stop(){ if(timer){ clearInterval(timer); timer=null; } }
+  box.querySelector('.prev').addEventListener('click',function(){ show(i-1); play(); });
+  box.querySelector('.next').addEventListener('click',function(){ show(i+1); play(); });
+  for(var k=0;k<dots.length;k++) dots[k].addEventListener('click',function(){ show(parseInt(this.getAttribute('data-i'),10)); play(); });
+  box.addEventListener('mouseenter',stop);
+  box.addEventListener('mouseleave',play);
+  var x0=null;
+  box.addEventListener('touchstart',function(e){ x0=e.touches[0].clientX; stop(); },{passive:true});
+  box.addEventListener('touchend',function(e){ if(x0!==null){ var dx=e.changedTouches[0].clientX-x0; if(Math.abs(dx)>40) show(i+(dx<0?1:-1)); } x0=null; play(); },{passive:true});
+  play();
+})();
 </script>
 </body>
 </html>
