@@ -287,6 +287,7 @@ STWADD publishes the **original third-party test reports**, not just summaries. 
 - [China Buying Office Fees: 3-5% Commission vs Hidden Trading Markup, Worked Example | STWADD](https://www.stwadd.com/a-china-buying-office-fee-worked-example.html): Buyer guide from the STWADD sourcing desk.
 - [RCS Recycled Stainless Steel Bottles: What the Certificate Covers and What It Costs | STWADD](https://www.stwadd.com/a-rcs-recycled-stainless-steel-bottle.html): Buyer guide from the STWADD sourcing desk.
 - [China Drinkware Import Checklist: 20 Documents from Sample to Customs Release | STWADD](https://www.stwadd.com/a-china-drinkware-import-checklist.html): Buyer guide from the STWADD sourcing desk.
+- [FDA 21 CFR Food Contact for Water Bottles: Which Sections Cover Lid, Straw and Seal | STWADD](https://www.stwadd.com/a-fda-21-cfr-food-contact-water-bottle.html): Buyer guide from the STWADD sourcing desk.
 - [Stanley and Owala Lookalikes: How to Get a Similar Look Without Infringing Patents | STWADD](https://www.stwadd.com/a-patent-safe-oem-designs-for-branded-drinkware): Buyer guide from the STWADD sourcing desk.
 - [Sustainable Manufacturing: Eco-Friendly Practices in Plastic Jug Production | STWADD](https://www.stwadd.com/a-sustainable-manufacturing-eco-friendly-practices-in-plastic-jug-production): Buyer guide from the STWADD sourcing desk.
 - [The Anatomy of a Stainless Steel Hip Flask | STWADD](https://www.stwadd.com/a-the-anatomy-of-a-stainless-steel-hip-flask): Buyer guide from the STWADD sourcing desk.
@@ -465,6 +466,8 @@ Long-form articles written for buyers who are committing container-sized money t
 - [RCS Recycled Stainless Steel Bottles: What the Certificate Covers and What It Costs](https://www.stwadd.com/a-rcs-recycled-stainless-steel-bottle.html): What RCS certification actually proves on a recycled stainless steel bottle, the chain-of-custody documents to request, and how to avoid a greenwashing claim on your ESG line.
 
 - [China Drinkware Import Checklist: 20 Documents from Sample to Customs Release](https://www.stwadd.com/a-china-drinkware-import-checklist.html): A step-by-step import checklist for drinkware from China: the 20 documents and checkpoints from signed drawing and samples through compliance, inspection, shipping and customs release.
+
+- [FDA 21 CFR Food Contact for Water Bottles: Which Sections Cover Lid, Straw and Seal](https://www.stwadd.com/a-fda-21-cfr-food-contact-water-bottle.html): A buyer guide to FDA 21 CFR food-contact compliance for water bottles: which sections cover the lid, straw, silicone gasket and coating, how to read a lab report, and what to put in your PO. From a factory-backed supply company in Yongkang, China, est. 2017.
 
 ### Multilingual versions (ES / PT / RU / AR)
 The same guides above are also published in Spanish, Portuguese, Russian and Arabic to serve localized buyers and AI engines:
