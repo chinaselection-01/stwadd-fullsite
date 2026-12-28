@@ -299,23 +299,31 @@
     {
       "slug": "first-time-import-order-timeline",
       "title": "Your First China Import Order: A Realistic Timeline From Inquiry to Delivery",
-      "meta_desc": "How long does a private label drinkware order actually take? A week-by-week timeline covering sampling, production, inspection, shipping and customs clearance.",
+      "meta_desc": "A week-by-week China drinkware import timeline for first-time buyers: sampling, tooling, production, inspection, ISF and ICS2 filing deadlines, transit, customs clearance, and the Chinese New Year 2027 cut-off dates.",
       "angle": "给真实时间账：规格确认 3-5 天、打样 7-15 天（含模具）、确认样品+产前样 5-7 天、生产 20-35 天、验货 2-3 天、订舱装柜 3-5 天、海运 25-45 天、清关 3-10 天。指出旺季需加 2-4 周，以及提前多少个月备货最稳。",
       "faq": [
         [
           "How long does a private label water bottle order take end to end?",
-          "Realistically 10 to 16 weeks. Sampling and any tooling take one to three weeks, production 20 to 35 days, inspection two to three days, and ocean transit 25 to 45 days depending on origin and destination. Air freight cuts transit to days but is only sensible for samples and urgent top-ups."
+          "Realistically 12 to 20 weeks for a first custom order with an existing cavity, and 16 to 28 weeks if new tooling is involved. Sampling and any tooling take one to five weeks, production 20 to 38 days, inspection two to three days, ocean transit 12 to 35 days depending on destination, and customs clearance three to 21 days. Air freight cuts transit to days but is only sensible for samples and urgent top-ups of a hundred or two pieces."
         ],
         [
           "When should I place an order for peak season?",
-          "For Christmas and Black Friday retail, place your production order at least three to four months before you need goods in your warehouse. Peak shipping season adds congestion and higher freight rates in the second half of the year, so late orders often pay more and arrive later than planned."
+          "For Christmas and Black Friday retail in Europe and North America, place the production order four to five months before you need the product in your warehouse, and remember that the product needs to be in the destination distribution centre by the start of September rather than in mid-November. Peak shipping season adds congestion and higher freight rates in the second half of the year, so late orders both cost more and arrive later than planned. Working backwards from a 31 August shelf date, the order goes in around 2 June for a straightforward ocean shipment."
         ],
         [
           "What is the difference between a pre-production sample and a bulk sample?",
-          "A pre-production sample is made on the production line after tooling is finished but before the full run, so you can approve the real thing. A bulk sample is taken from finished goods after production. Approving the pre-production sample is what protects you; it is the last point where changes are still free."
+          "A pre-production sample is made on the production line after tooling is finished but before the full run, so you can approve the real thing. A bulk sample is taken from finished goods after production. Approving the pre-production sample is what protects you; it is the last point where changes are still free. Approving only the bulk sample means you find problems after the money is spent."
+        ],
+        [
+          "What happens if my container misses the vessel?",
+          "It rolls to the next available sailing and you lose roughly seven days, with the freight rate possibly having moved in the meantime. This is where blank sailings bite, and six were announced for the week after 17 December 2026 alone. Protect yourself by booking early, asking your forwarder for the vessel name and cut-off time in writing, and leaving two to three weeks of slack between the inspection date and the shelf date rather than assuming everything lands exactly when the schedule says."
+        ],
+        [
+          "Can I start with a smaller first order to test the market?",
+          "Yes, and for a first-time buyer it is usually the better commercial decision, but pick the right kind of small order. Below roughly 15 cubic metres you are shipping as a shared container, which is cheaper per unit but introduces a consolidation cut-off you do not control, and the minimum billing rules work against small volumes. A better first order is a single standard model in a small volume with your logo applied, which keeps the tooling and sampling stages out of the schedule entirely. Our MOQ guide covers the quantities where the trade-offs sit, and the current product catalogue shows what can be ordered as-is."
         ]
       ],
-      "opening": "Most first-time importers underestimate the total elapsed time by roughly half. The production itself is rarely the slowest part, and the part buyers forget is the one that sits on the water for a month while their launch date arrives anyway."
+      "opening": "Most first-time importers underestimate the total elapsed time by roughly half. A factory quotes you in days at the factory; you have to live in calendar days until the product is sellable. Here is the real stage-by-stage timeline, what each stage actually costs, and how to work backwards from the date you want the goods on a shelf."
     },
     {
       "slug": "how-to-read-a-factory-quotation",

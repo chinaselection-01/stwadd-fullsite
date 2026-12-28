@@ -363,6 +363,7 @@ STWADD publishes the **original third-party test reports**, not just summaries. 
 - [Why Hotels Are Switching to Insulated Tumblers for Guest Services | STWADD](https://www.stwadd.com/a-why-hotels-are-switching-to-insulated-tumblers-for-guest-services): Buyer guide from the STWADD sourcing desk.
 - [Why Is My Water Bottle Sweating? Condensation vs. Leak | STWADD](https://www.stwadd.com/a-why-is-my-water-bottle-sweating-condensation): Buyer guide from the STWADD sourcing desk.
 - [Why Your Quoted Price Is Not What You Pay: Hidden Costs in China Sourcing | STWADD](https://www.stwadd.com/a-why-your-quoted-price-is-not-what-you-pay): Buyer guide from the STWADD sourcing desk.
+- [Your First China Import Order: A Realistic Timeline From Inquiry to Delivery | STWADD](https://www.stwadd.com/a-first-time-import-order-timeline): Buyer guide from the STWADD sourcing desk.
 
 ### Full URL list
 The complete sitemap (every category page, product page and article) is at https://www.stwadd.com/sitemap.xml. Category hub pages are the crawlable entry points for each product family; product detail pages carry capacity, material, carton quantity and an enquiry button, and no unit prices are published anywhere on this site.
@@ -442,6 +443,8 @@ Long-form articles written for buyers who are committing container-sized money t
 - [How to Test Vacuum Insulation on a Sample: Four Conditions Every Retention Claim Needs](https://www.stwadd.com/a-vacuum-insulation-test-method.html): Why "24 hours cold" means nothing without test conditions, and the four variables — start temperature, ambient temperature, fill volume and measurement method — every retention claim must state.
 
 - [Laser Engraving vs UV Printing vs Screen Print on Tumblers: Which Logo Process to Specify](https://www.stwadd.com/a-laser-engraving-vs-uv-printing-tumbler.html): A buyer's comparison of laser engraving, UV printing, screen print and sublimation on insulated tumblers: durability, colour, MOQ, artwork requirements and cost drivers.
+
+- [Your First China Import Order: A Realistic Timeline From Inquiry to Delivery](https://www.stwadd.com/a-first-time-import-order-timeline.html): A stage-by-stage calendar for a first drinkware import — the nine stages and what each one actually costs, the two compliance filings due 24 hours before the vessel sails (US ISF 10+2 and EU ICS2 ENS), real schedule-reliability data for Ningbo and Shanghai, the Chinese New Year 2027 factory shutdown window, and a worked backwards plan from a target shelf date to the day you must place the order.
 
 - [Cup-Holder-Friendly Tumbler Specs: Base Diameter, Taper and Handle Clearance](https://www.stwadd.com/a-cup-holder-friendly-tumbler-specs.html): Why a 40 oz tumbler fits some cup holders and not others: base diameter, taper, wall thickness and handle clearance, with the exact drawing dimensions buyers should lock before sampling.
 
