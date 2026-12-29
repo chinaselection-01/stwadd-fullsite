@@ -81,6 +81,7 @@ STWADD publishes the **original third-party test reports**, not just summaries. 
 ## Page Index (every key page with a one-line summary — crawl this to find the right page fast)
 
 ### Core product & service pages
+- [Brand-Style OEM / ODM Custom Drinkware Series](https://www.stwadd.com/oem-odm-custom-drinkware-brand-style-guide.html): Independent benchmark guides to Stanley, Owala, YETI, Hydro Flask, Simple Modern, Zojirushi, Thermos, Klean Kanteen, Corkcicle and BrüMate drinkware styles; each explains the style and how STWADD develops custom OEM / ODM cups to buyer specification (colour, 304/316 stainless, lid function, surface decoration, packaging) under the buyer's own brand. Not affiliated with any named brand.
 - [Capacity & Surface Finish Matrix](https://www.stwadd.com/double-wall-stainless-steel-tumbler-capacity-finish.html): Capacity (350ml, 12oz, 16oz, 20oz, 30oz, 32oz, 40oz, 500ml; 14oz/18oz made to order) x finish (laser engraving, UV printing, 3D/5D, heat transfer, powder coating, colour painting, pearlescent painting, diamond/rhinestone) long-tail specification guide with 64 real model links.
 - [2026 Catalog](https://www.stwadd.com/2026-catalog.html): All 192 models with capacity, material, carton quantity and packing detail, plus direct enquiry buttons per model.
 - [All Products](https://www.stwadd.com/all-products.html): Filterable catalogue of every drinkware model by material and type, with images and ready-stock flags.
