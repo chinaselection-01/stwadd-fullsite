@@ -63,6 +63,8 @@ Dedicated category pages (one per category — sourcing process, private-label o
 
 - [LFGB vs FDA for Drinkware: What Each Test Covers and Which Markets Ask for It](https://www.stwadd.com/a-lfgb-vs-fda-drinkware.html): A buyer&#x27;s guide to LFGB vs FDA food-contact testing for drinkware: legal basis, the sensory test difference, which components are checked, and what to put in a dual-market RFQ or PO. From a factory-backed supply company in Yongkang, China, est. 2017.
 
+- [When Does a Tumbler Need a California Prop 65 Warning? A Buyer Decision Tree](https://www.stwadd.com/a-prop-65-warning-tumbler-decision-tree.html): A buyer decision tree for California Prop 65 warnings on water bottles and tumblers: lead MADL 0.5 ug/day vs NSRL 15 ug/day, where lead sits, the 2028 short-form label change, online warning rules and five PO clauses. Factory-backed supply company in Yongkang, est. 2017.
+
 ### Multilingual versions (ES / PT / RU / AR)
 - China Buying Office / Sourcing Agent: [ES](https://www.stwadd.com/es/sourcing-agent.html) | [PT](https://www.stwadd.com/pt/sourcing-agent.html) | [RU](https://www.stwadd.com/ru/sourcing-agent.html) | [AR](https://www.stwadd.com/ar/sourcing-agent.html)
 
@@ -297,6 +299,7 @@ STWADD publishes the **original third-party test reports**, not just summaries. 
 - [China Drinkware Import Checklist: 20 Documents from Sample to Customs Release | STWADD](https://www.stwadd.com/a-china-drinkware-import-checklist.html): Buyer guide from the STWADD sourcing desk.
 - [FDA 21 CFR Food Contact for Water Bottles: Which Sections Cover Lid, Straw and Seal | STWADD](https://www.stwadd.com/a-fda-21-cfr-food-contact-water-bottle.html): Buyer guide from the STWADD sourcing desk.
 - [LFGB vs FDA for Drinkware: What Each Test Covers and Which Markets Ask for It | STWADD](https://www.stwadd.com/a-lfgb-vs-fda-drinkware.html): Buyer guide from the STWADD sourcing desk.
+- [When Does a Tumbler Need a California Prop 65 Warning? A Buyer Decision Tree | STWADD](https://www.stwadd.com/a-prop-65-warning-tumbler-decision-tree.html): Buyer guide from the STWADD sourcing desk.
 - [Stanley and Owala Lookalikes: How to Get a Similar Look Without Infringing Patents | STWADD](https://www.stwadd.com/a-patent-safe-oem-designs-for-branded-drinkware): Buyer guide from the STWADD sourcing desk.
 - [Sustainable Manufacturing: Eco-Friendly Practices in Plastic Jug Production | STWADD](https://www.stwadd.com/a-sustainable-manufacturing-eco-friendly-practices-in-plastic-jug-production): Buyer guide from the STWADD sourcing desk.
 - [The Anatomy of a Stainless Steel Hip Flask | STWADD](https://www.stwadd.com/a-the-anatomy-of-a-stainless-steel-hip-flask): Buyer guide from the STWADD sourcing desk.
