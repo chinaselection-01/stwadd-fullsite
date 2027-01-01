@@ -169,4 +169,57 @@ Disallow: /login
 Disallow: /register
 Disallow: /shop-cart
 
+# Applebot - Siri / Spotlight / Apple Intelligence web index (main crawler)
+User-agent: Applebot
+Allow: /
+Disallow: /admin
+Disallow: /inquire
+Disallow: /login
+Disallow: /register
+Disallow: /shop-cart
+
+# Meta AI (Facebook / WhatsApp / Instagram answers)
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /admin
+Disallow: /inquire
+Disallow: /login
+Disallow: /register
+Disallow: /shop-cart
+
+User-agent: Meta-ExternalAgent/1.1
+Allow: /
+Disallow: /admin
+Disallow: /inquire
+Disallow: /login
+Disallow: /register
+Disallow: /shop-cart
+
+# DuckDuckGo AI answers (Duck.ai)
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /admin
+Disallow: /inquire
+Disallow: /login
+Disallow: /register
+Disallow: /shop-cart
+
+# Mistral Le Chat live answers
+User-agent: MistralAI-User
+Allow: /
+Disallow: /admin
+Disallow: /inquire
+Disallow: /login
+Disallow: /register
+Disallow: /shop-cart
+
+# you.com
+User-agent: YouBot
+Allow: /
+Disallow: /admin
+Disallow: /inquire
+Disallow: /login
+Disallow: /register
+Disallow: /shop-cart
+
 Sitemap: https://stwadd.com/sitemap.xml
