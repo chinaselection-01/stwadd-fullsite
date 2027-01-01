@@ -305,6 +305,15 @@
       if (pre) { input.value = pre; search(pre); }
     });
 
+    // 用户还没输入时也预取索引，避免首次输入的等待。
+    // 用 requestIdleCallback 让它不抢首屏渲染。
+    var prefetch = function () { load(function () {}); };
+    if (typeof window.requestIdleCallback === 'function') {
+      window.requestIdleCallback(prefetch, { timeout: 2500 });
+    } else {
+      setTimeout(prefetch, 800);
+    }
+
     var timer = null;
     input.addEventListener('input', function () {
       clearTimeout(timer);
