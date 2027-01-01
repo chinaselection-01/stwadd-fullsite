@@ -12,7 +12,7 @@
   <meta property="og:title" content="" />
   <meta property="og:image" content="/images/yfisher/m5671-1724987713175-logo-150.png"/>
   <meta property="og:description" content="" />
-  <meta property="og:url" content="https://www.stwadd.com/404.html" />
+  <meta property="og:url" content="https://stwadd.com/404.html" />
   <!DOCTYPE html>
 <html data-app-version="1.5.11" lang="en">
 <head>
@@ -36,7 +36,7 @@
   
 
   <meta property="og:description" content="" />
-  <meta property="og:url" content="https://www.stwadd.com/shtml_include/header/code-verification.html" />
+  <meta property="og:url" content="https://stwadd.com/shtml_include/header/code-verification.html" />
 
   
 
@@ -54,20 +54,20 @@
 
   <script type="application/ld+json">[]</script>
   <link rel="icon" href="/images/yfisher/m0-1717574806409-stwadd-logo-png100-t3-scale100.webp">
-  <link rel="canonical" href="https://www.stwadd.com/shtml_include/header/code-verification.html" />
+  <link rel="canonical" href="https://stwadd.com/shtml_include/header/code-verification.html" />
   
-  <link rel="alternate" hreflang="en" href="https://www.stwadd.com/shtml_include/header/code-verification.html" />
+  <link rel="alternate" hreflang="en" href="https://stwadd.com/shtml_include/header/code-verification.html" />
   
-  <link rel="alternate" hreflang="ru" href="https://www.stwadd.com/ru/shtml_include/header/code-verification.html" />
+  <link rel="alternate" hreflang="ru" href="https://stwadd.com/ru/shtml_include/header/code-verification.html" />
   
-  <link rel="alternate" hreflang="pt" href="https://www.stwadd.com/pt/shtml_include/header/code-verification.html" />
+  <link rel="alternate" hreflang="pt" href="https://stwadd.com/pt/shtml_include/header/code-verification.html" />
   
-  <link rel="alternate" hreflang="es" href="https://www.stwadd.com/es/shtml_include/header/code-verification.html" />
+  <link rel="alternate" hreflang="es" href="https://stwadd.com/es/shtml_include/header/code-verification.html" />
   
-  <link rel="alternate" hreflang="ar" href="https://www.stwadd.com/ar/shtml_include/header/code-verification.html" />
+  <link rel="alternate" hreflang="ar" href="https://stwadd.com/ar/shtml_include/header/code-verification.html" />
   
-  <link rel="preconnect" href="https://www.stwadd.com/shtml_include/header/code-verification.html" />
-  <link rel="dns-prefetch" href="https://www.stwadd.com/shtml_include/header/code-verification.html" />
+  <link rel="preconnect" href="https://stwadd.com/shtml_include/header/code-verification.html" />
+  <link rel="dns-prefetch" href="https://stwadd.com/shtml_include/header/code-verification.html" />
   <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
   
   <link rel="dns-prefetch" href="https://www.google-analytics.com/" />
@@ -187,11 +187,11 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://www.stwadd.com/#organization",
+      "@id": "https://stwadd.com/#organization",
       "name": "YONGKANG STWADD HOUSEWARE CO., LTD",
       "legalName": "永康市圣瓦达日用品有限公司",
-      "url": "https://www.stwadd.com",
-      "logo": "https://www.stwadd.com/logo.png",
+      "url": "https://stwadd.com",
+      "logo": "https://stwadd.com/logo.png",
       "foundingDate": "2017",
       "description": "A BSCI-certified factory & strategic partner for global brands. We deliver custom stainless steel vacuum mugs with flawless execution, 2-7 day lead times, and a partnership philosophy that values long-term success and mutual recognition. Recognized primary supplier for clients like AGA24.",
       "serviceType": "Manufacturer, Trading Company, Sourcing Agent",
@@ -387,7 +387,7 @@
           </div>
   <div class="unit-header-language__items hide flags-sprite-loader" lazy-src="/assets/images/flags-sprite.webp" lazy-type="background">
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/shtml_include/header/code-verification.html" title="English">
+        <a href="https://stwadd.com/shtml_include/header/code-verification.html" title="English">
           <i class="unit-header-language__item--icon flag-icon flag-icon-en"></i>
           <span style="display: none"><img alt="English" data-src="/assets/images/flags/en.gif"></span>
           <span class="unit-header-language__item--title code-text--en">English</span>
@@ -395,7 +395,7 @@
         </a>
       </div>
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/ru/shtml_include/header/code-verification.html" title="Pусский">
+        <a href="https://stwadd.com/ru/shtml_include/header/code-verification.html" title="Pусский">
           <i class="unit-header-language__item--icon flag-icon flag-icon-ru"></i>
           <span style="display: none"><img alt="Pусский" data-src="/assets/images/flags/ru.gif"></span>
           <span class="unit-header-language__item--title code-text--ru">Pусский</span>
@@ -403,7 +403,7 @@
         </a>
       </div>
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/pt/shtml_include/header/code-verification.html" title="Português">
+        <a href="https://stwadd.com/pt/shtml_include/header/code-verification.html" title="Português">
           <i class="unit-header-language__item--icon flag-icon flag-icon-pt"></i>
           <span style="display: none"><img alt="Português" data-src="/assets/images/flags/pt.gif"></span>
           <span class="unit-header-language__item--title code-text--pt">Português</span>
@@ -411,7 +411,7 @@
         </a>
       </div>
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/es/shtml_include/header/code-verification.html" title="Español">
+        <a href="https://stwadd.com/es/shtml_include/header/code-verification.html" title="Español">
           <i class="unit-header-language__item--icon flag-icon flag-icon-es"></i>
           <span style="display: none"><img alt="Español" data-src="/assets/images/flags/es.gif"></span>
           <span class="unit-header-language__item--title code-text--es">Español</span>
@@ -419,7 +419,7 @@
         </a>
       </div>
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/ar/shtml_include/header/code-verification.html" title="العربية">
+        <a href="https://stwadd.com/ar/shtml_include/header/code-verification.html" title="العربية">
           <i class="unit-header-language__item--icon flag-icon flag-icon-ar"></i>
           <span style="display: none"><img alt="العربية" data-src="/assets/images/flags/ar.gif"></span>
           <span class="unit-header-language__item--title code-text--ar">العربية</span>
@@ -2430,14 +2430,14 @@
 
   <script type="application/ld+json">[]</script>
   <link rel="icon" href="/images/yfisher/m0-1717574806409-stwadd-logo-png100-t3-scale100.webp">
-  <link rel="canonical" href="https://www.stwadd.com/404.html" />
-  <link rel="alternate" hreflang="en" href="https://www.stwadd.com/404.html" />
-  <link rel="alternate" hreflang="ru" href="https://www.stwadd.com/ru/404.html" />
-  <link rel="alternate" hreflang="pt" href="https://www.stwadd.com/pt/404.html" />
-  <link rel="alternate" hreflang="es" href="https://www.stwadd.com/es/404.html" />
-  <link rel="alternate" hreflang="ar" href="https://www.stwadd.com/ar/404.html" />
-  <link rel="preconnect" href="https://www.stwadd.com/404.html" />
-  <link rel="dns-prefetch" href="https://www.stwadd.com/404.html" />
+  <link rel="canonical" href="https://stwadd.com/404.html" />
+  <link rel="alternate" hreflang="en" href="https://stwadd.com/404.html" />
+  <link rel="alternate" hreflang="ru" href="https://stwadd.com/ru/404.html" />
+  <link rel="alternate" hreflang="pt" href="https://stwadd.com/pt/404.html" />
+  <link rel="alternate" hreflang="es" href="https://stwadd.com/es/404.html" />
+  <link rel="alternate" hreflang="ar" href="https://stwadd.com/ar/404.html" />
+  <link rel="preconnect" href="https://stwadd.com/404.html" />
+  <link rel="dns-prefetch" href="https://stwadd.com/404.html" />
   <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
   <link rel="dns-prefetch" href="https://www.google-analytics.com/" />
   <link rel="dns-prefetch" href="https://api-qqt.weyescloud.com/" />
@@ -2497,7 +2497,7 @@
   
 
   <meta property="og:description" content="" />
-  <meta property="og:url" content="https://www.stwadd.com/shtml_include/header/code-other.html" />
+  <meta property="og:url" content="https://stwadd.com/shtml_include/header/code-other.html" />
 
   
 
@@ -2515,20 +2515,20 @@
 
   <script type="application/ld+json">[]</script>
   <link rel="icon" href="/images/yfisher/m0-1717574806409-stwadd-logo-png100-t3-scale100.webp">
-  <link rel="canonical" href="https://www.stwadd.com/shtml_include/header/code-other.html" />
+  <link rel="canonical" href="https://stwadd.com/shtml_include/header/code-other.html" />
   
-  <link rel="alternate" hreflang="en" href="https://www.stwadd.com/shtml_include/header/code-other.html" />
+  <link rel="alternate" hreflang="en" href="https://stwadd.com/shtml_include/header/code-other.html" />
   
-  <link rel="alternate" hreflang="ru" href="https://www.stwadd.com/ru/shtml_include/header/code-other.html" />
+  <link rel="alternate" hreflang="ru" href="https://stwadd.com/ru/shtml_include/header/code-other.html" />
   
-  <link rel="alternate" hreflang="pt" href="https://www.stwadd.com/pt/shtml_include/header/code-other.html" />
+  <link rel="alternate" hreflang="pt" href="https://stwadd.com/pt/shtml_include/header/code-other.html" />
   
-  <link rel="alternate" hreflang="es" href="https://www.stwadd.com/es/shtml_include/header/code-other.html" />
+  <link rel="alternate" hreflang="es" href="https://stwadd.com/es/shtml_include/header/code-other.html" />
   
-  <link rel="alternate" hreflang="ar" href="https://www.stwadd.com/ar/shtml_include/header/code-other.html" />
+  <link rel="alternate" hreflang="ar" href="https://stwadd.com/ar/shtml_include/header/code-other.html" />
   
-  <link rel="preconnect" href="https://www.stwadd.com/shtml_include/header/code-other.html" />
-  <link rel="dns-prefetch" href="https://www.stwadd.com/shtml_include/header/code-other.html" />
+  <link rel="preconnect" href="https://stwadd.com/shtml_include/header/code-other.html" />
+  <link rel="dns-prefetch" href="https://stwadd.com/shtml_include/header/code-other.html" />
   <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
   
   <link rel="dns-prefetch" href="https://www.google-analytics.com/" />
@@ -2648,11 +2648,11 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://www.stwadd.com/#organization",
+      "@id": "https://stwadd.com/#organization",
       "name": "YONGKANG STWADD HOUSEWARE CO., LTD",
       "legalName": "永康市圣瓦达日用品有限公司",
-      "url": "https://www.stwadd.com",
-      "logo": "https://www.stwadd.com/logo.png",
+      "url": "https://stwadd.com",
+      "logo": "https://stwadd.com/logo.png",
       "foundingDate": "2017",
       "description": "A BSCI-certified factory & strategic partner for global brands. We deliver custom stainless steel vacuum mugs with flawless execution, 2-7 day lead times, and a partnership philosophy that values long-term success and mutual recognition. Recognized primary supplier for clients like AGA24.",
       "serviceType": "Manufacturer, Trading Company, Sourcing Agent",
@@ -2848,7 +2848,7 @@
           </div>
   <div class="unit-header-language__items hide flags-sprite-loader" lazy-src="/assets/images/flags-sprite.webp" lazy-type="background">
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/shtml_include/header/code-other.html" title="English">
+        <a href="https://stwadd.com/shtml_include/header/code-other.html" title="English">
           <i class="unit-header-language__item--icon flag-icon flag-icon-en"></i>
           <span style="display: none"><img alt="English" data-src="/assets/images/flags/en.gif"></span>
           <span class="unit-header-language__item--title code-text--en">English</span>
@@ -2856,7 +2856,7 @@
         </a>
       </div>
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/ru/shtml_include/header/code-other.html" title="Pусский">
+        <a href="https://stwadd.com/ru/shtml_include/header/code-other.html" title="Pусский">
           <i class="unit-header-language__item--icon flag-icon flag-icon-ru"></i>
           <span style="display: none"><img alt="Pусский" data-src="/assets/images/flags/ru.gif"></span>
           <span class="unit-header-language__item--title code-text--ru">Pусский</span>
@@ -2864,7 +2864,7 @@
         </a>
       </div>
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/pt/shtml_include/header/code-other.html" title="Português">
+        <a href="https://stwadd.com/pt/shtml_include/header/code-other.html" title="Português">
           <i class="unit-header-language__item--icon flag-icon flag-icon-pt"></i>
           <span style="display: none"><img alt="Português" data-src="/assets/images/flags/pt.gif"></span>
           <span class="unit-header-language__item--title code-text--pt">Português</span>
@@ -2872,7 +2872,7 @@
         </a>
       </div>
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/es/shtml_include/header/code-other.html" title="Español">
+        <a href="https://stwadd.com/es/shtml_include/header/code-other.html" title="Español">
           <i class="unit-header-language__item--icon flag-icon flag-icon-es"></i>
           <span style="display: none"><img alt="Español" data-src="/assets/images/flags/es.gif"></span>
           <span class="unit-header-language__item--title code-text--es">Español</span>
@@ -2880,7 +2880,7 @@
         </a>
       </div>
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/ar/shtml_include/header/code-other.html" title="العربية">
+        <a href="https://stwadd.com/ar/shtml_include/header/code-other.html" title="العربية">
           <i class="unit-header-language__item--icon flag-icon flag-icon-ar"></i>
           <span style="display: none"><img alt="العربية" data-src="/assets/images/flags/ar.gif"></span>
           <span class="unit-header-language__item--title code-text--ar">العربية</span>
@@ -4952,11 +4952,11 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://www.stwadd.com/#organization",
+      "@id": "https://stwadd.com/#organization",
       "name": "YONGKANG STWADD HOUSEWARE CO., LTD",
       "legalName": "永康市圣瓦达日用品有限公司",
-      "url": "https://www.stwadd.com",
-      "logo": "https://www.stwadd.com/logo.png",
+      "url": "https://stwadd.com",
+      "logo": "https://stwadd.com/logo.png",
       "foundingDate": "2017",
       "description": "A BSCI-certified factory & strategic partner for global brands. We deliver custom stainless steel vacuum mugs with flawless execution, 2-7 day lead times, and a partnership philosophy that values long-term success and mutual recognition. Recognized primary supplier for clients like AGA24.",
       "serviceType": "Manufacturer, Trading Company, Sourcing Agent",
@@ -5099,7 +5099,7 @@
           </div>
   <div class="unit-header-language__items hide flags-sprite-loader" lazy-src="/assets/images/flags-sprite.webp" lazy-type="background">
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/404.html" title="English">
+        <a href="https://stwadd.com/404.html" title="English">
           <i class="unit-header-language__item--icon flag-icon flag-icon-en"></i>
           <span style="display: none"><img alt="English" data-src="/assets/images/flags/en.gif"></span>
           <span class="unit-header-language__item--title code-text--en">English</span>
@@ -5107,7 +5107,7 @@
         </a>
       </div>
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/ru/404.html" title="Pусский">
+        <a href="https://stwadd.com/ru/404.html" title="Pусский">
           <i class="unit-header-language__item--icon flag-icon flag-icon-ru"></i>
           <span style="display: none"><img alt="Pусский" data-src="/assets/images/flags/ru.gif"></span>
           <span class="unit-header-language__item--title code-text--ru">Pусский</span>
@@ -5115,7 +5115,7 @@
         </a>
       </div>
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/pt/404.html" title="Português">
+        <a href="https://stwadd.com/pt/404.html" title="Português">
           <i class="unit-header-language__item--icon flag-icon flag-icon-pt"></i>
           <span style="display: none"><img alt="Português" data-src="/assets/images/flags/pt.gif"></span>
           <span class="unit-header-language__item--title code-text--pt">Português</span>
@@ -5123,7 +5123,7 @@
         </a>
       </div>
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/es/404.html" title="Español">
+        <a href="https://stwadd.com/es/404.html" title="Español">
           <i class="unit-header-language__item--icon flag-icon flag-icon-es"></i>
           <span style="display: none"><img alt="Español" data-src="/assets/images/flags/es.gif"></span>
           <span class="unit-header-language__item--title code-text--es">Español</span>
@@ -5131,7 +5131,7 @@
         </a>
       </div>
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/ar/404.html" title="العربية">
+        <a href="https://stwadd.com/ar/404.html" title="العربية">
           <i class="unit-header-language__item--icon flag-icon flag-icon-ar"></i>
           <span style="display: none"><img alt="العربية" data-src="/assets/images/flags/ar.gif"></span>
           <span class="unit-header-language__item--title code-text--ar">العربية</span>
@@ -6729,7 +6729,7 @@
   
 
   <meta property="og:description" content="" />
-  <meta property="og:url" content="https://www.stwadd.com/shtml_include/footer/code-other.html" />
+  <meta property="og:url" content="https://stwadd.com/shtml_include/footer/code-other.html" />
 
   
 
@@ -6747,20 +6747,20 @@
 
   <script type="application/ld+json">[]</script>
   <link rel="icon" href="/images/yfisher/m0-1717574806409-stwadd-logo-png100-t3-scale100.webp">
-  <link rel="canonical" href="https://www.stwadd.com/shtml_include/footer/code-other.html" />
+  <link rel="canonical" href="https://stwadd.com/shtml_include/footer/code-other.html" />
   
-  <link rel="alternate" hreflang="en" href="https://www.stwadd.com/shtml_include/footer/code-other.html" />
+  <link rel="alternate" hreflang="en" href="https://stwadd.com/shtml_include/footer/code-other.html" />
   
-  <link rel="alternate" hreflang="ru" href="https://www.stwadd.com/ru/shtml_include/footer/code-other.html" />
+  <link rel="alternate" hreflang="ru" href="https://stwadd.com/ru/shtml_include/footer/code-other.html" />
   
-  <link rel="alternate" hreflang="pt" href="https://www.stwadd.com/pt/shtml_include/footer/code-other.html" />
+  <link rel="alternate" hreflang="pt" href="https://stwadd.com/pt/shtml_include/footer/code-other.html" />
   
-  <link rel="alternate" hreflang="es" href="https://www.stwadd.com/es/shtml_include/footer/code-other.html" />
+  <link rel="alternate" hreflang="es" href="https://stwadd.com/es/shtml_include/footer/code-other.html" />
   
-  <link rel="alternate" hreflang="ar" href="https://www.stwadd.com/ar/shtml_include/footer/code-other.html" />
+  <link rel="alternate" hreflang="ar" href="https://stwadd.com/ar/shtml_include/footer/code-other.html" />
   
-  <link rel="preconnect" href="https://www.stwadd.com/shtml_include/footer/code-other.html" />
-  <link rel="dns-prefetch" href="https://www.stwadd.com/shtml_include/footer/code-other.html" />
+  <link rel="preconnect" href="https://stwadd.com/shtml_include/footer/code-other.html" />
+  <link rel="dns-prefetch" href="https://stwadd.com/shtml_include/footer/code-other.html" />
   <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
   
   <link rel="dns-prefetch" href="https://www.google-analytics.com/" />
@@ -6880,11 +6880,11 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://www.stwadd.com/#organization",
+      "@id": "https://stwadd.com/#organization",
       "name": "YONGKANG STWADD HOUSEWARE CO., LTD",
       "legalName": "永康市圣瓦达日用品有限公司",
-      "url": "https://www.stwadd.com",
-      "logo": "https://www.stwadd.com/logo.png",
+      "url": "https://stwadd.com",
+      "logo": "https://stwadd.com/logo.png",
       "foundingDate": "2017",
       "description": "A BSCI-certified factory & strategic partner for global brands. We deliver custom stainless steel vacuum mugs with flawless execution, 2-7 day lead times, and a partnership philosophy that values long-term success and mutual recognition. Recognized primary supplier for clients like AGA24.",
       "serviceType": "Manufacturer, Trading Company, Sourcing Agent",
@@ -7080,7 +7080,7 @@
           </div>
   <div class="unit-header-language__items hide flags-sprite-loader" lazy-src="/assets/images/flags-sprite.webp" lazy-type="background">
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/shtml_include/footer/code-other.html" title="English">
+        <a href="https://stwadd.com/shtml_include/footer/code-other.html" title="English">
           <i class="unit-header-language__item--icon flag-icon flag-icon-en"></i>
           <span style="display: none"><img alt="English" data-src="/assets/images/flags/en.gif"></span>
           <span class="unit-header-language__item--title code-text--en">English</span>
@@ -7088,7 +7088,7 @@
         </a>
       </div>
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/ru/shtml_include/footer/code-other.html" title="Pусский">
+        <a href="https://stwadd.com/ru/shtml_include/footer/code-other.html" title="Pусский">
           <i class="unit-header-language__item--icon flag-icon flag-icon-ru"></i>
           <span style="display: none"><img alt="Pусский" data-src="/assets/images/flags/ru.gif"></span>
           <span class="unit-header-language__item--title code-text--ru">Pусский</span>
@@ -7096,7 +7096,7 @@
         </a>
       </div>
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/pt/shtml_include/footer/code-other.html" title="Português">
+        <a href="https://stwadd.com/pt/shtml_include/footer/code-other.html" title="Português">
           <i class="unit-header-language__item--icon flag-icon flag-icon-pt"></i>
           <span style="display: none"><img alt="Português" data-src="/assets/images/flags/pt.gif"></span>
           <span class="unit-header-language__item--title code-text--pt">Português</span>
@@ -7104,7 +7104,7 @@
         </a>
       </div>
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/es/shtml_include/footer/code-other.html" title="Español">
+        <a href="https://stwadd.com/es/shtml_include/footer/code-other.html" title="Español">
           <i class="unit-header-language__item--icon flag-icon flag-icon-es"></i>
           <span style="display: none"><img alt="Español" data-src="/assets/images/flags/es.gif"></span>
           <span class="unit-header-language__item--title code-text--es">Español</span>
@@ -7112,7 +7112,7 @@
         </a>
       </div>
           <div class="unit-header-language__item">
-        <a href="https://www.stwadd.com/ar/shtml_include/footer/code-other.html" title="العربية">
+        <a href="https://stwadd.com/ar/shtml_include/footer/code-other.html" title="العربية">
           <i class="unit-header-language__item--icon flag-icon flag-icon-ar"></i>
           <span style="display: none"><img alt="العربية" data-src="/assets/images/flags/ar.gif"></span>
           <span class="unit-header-language__item--title code-text--ar">العربية</span>

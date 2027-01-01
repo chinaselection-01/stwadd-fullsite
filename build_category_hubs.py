@@ -10,7 +10,7 @@ Build static category HUB pages for stwadd.com (P0/P1 remediation).
 import json, os, html, datetime, re, glob
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-SITE = "https://www.stwadd.com"
+SITE = "https://stwadd.com"
 
 # ---- category definitions (slug, display name, match keywords, intro, faqs) ----
 CATEGORIES = [

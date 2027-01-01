@@ -20,7 +20,7 @@ TODAY = datetime.date.today().isoformat()
 ORG = {
     "@type": "Organization",
     "name": "Yongkang STWADD Houseware Co., Ltd.",
-    "url": "https://www.stwadd.com",
+    "url": "https://stwadd.com",
     "email": "bob@stwadd.com",
     "telephone": "+86-150-8822-8843",
     "address": {
@@ -85,7 +85,7 @@ def build_body(t):
 
 
 def jsonld(t):
-    url = f"https://www.stwadd.com/a-{t['slug']}.html"
+    url = f"https://stwadd.com/a-{t['slug']}.html"
     article = {
         "@context": "https://schema.org",
         "@type": "Article",
@@ -95,17 +95,17 @@ def jsonld(t):
         "datePublished": TODAY,
         "dateModified": TODAY,
         "inLanguage": "en",
-        "author": {"@type": "Organization", "name": "Yongkang STWADD Houseware Co., Ltd.", "url": "https://www.stwadd.com"},
-        "publisher": {"@type": "Organization", "name": "Yongkang STWADD Houseware Co., Ltd.", "url": "https://www.stwadd.com"},
+        "author": {"@type": "Organization", "name": "Yongkang STWADD Houseware Co., Ltd.", "url": "https://stwadd.com"},
+        "publisher": {"@type": "Organization", "name": "Yongkang STWADD Houseware Co., Ltd.", "url": "https://stwadd.com"},
         "mainEntityOfPage": {"@type": "WebPage", "@id": url},
-        "image": "https://www.stwadd.com/product-images/720ml-aurora-straw-tumbler-insulated-drinkware-wholesale-oem.jpeg"
+        "image": "https://stwadd.com/product-images/720ml-aurora-straw-tumbler-insulated-drinkware-wholesale-oem.jpeg"
     }
     crumb = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.stwadd.com/"},
-            {"@type": "ListItem", "position": 2, "name": "Buyer's Guides", "item": "https://www.stwadd.com/guides/index.html"},
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://stwadd.com/"},
+            {"@type": "ListItem", "position": 2, "name": "Buyer's Guides", "item": "https://stwadd.com/guides/index.html"},
             {"@type": "ListItem", "position": 3, "name": t['title'], "item": url}
         ]
     }
@@ -125,7 +125,7 @@ def jsonld(t):
 
 def build_page(t):
     slug, title = t['slug'], t['title']
-    url = f"https://www.stwadd.com/a-{slug}.html"
+    url = f"https://stwadd.com/a-{slug}.html"
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -158,7 +158,7 @@ def build_page(t):
 </div>
 
 <div class="footer">
-  <p><a href="https://www.stwadd.com"><strong>www.stwadd.com</strong></a> · WhatsApp: <a href="https://wa.me/8615088228843">+86 150 8822 8843</a> · Email: <a href="mailto:bob@stwadd.com">bob@stwadd.com</a></p>
+  <p><a href="https://stwadd.com"><strong>www.stwadd.com</strong></a> · WhatsApp: <a href="https://wa.me/8615088228843">+86 150 8822 8843</a> · Email: <a href="mailto:bob@stwadd.com">bob@stwadd.com</a></p>
   <p style="margin-top:6px;font-size:12px;color:#aaa">Yongkang STWADD Houseware Co., Ltd. · No. 138-1, Shifang East Road, Industrial Function Zone (Huku) · Yongkang · Zhejiang 321300 · China</p>
 </div>
 

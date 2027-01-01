@@ -6,7 +6,7 @@ import os, json, html
 OUT = "categories"
 os.makedirs(OUT, exist_ok=True)
 
-SITE = "https://www.stwadd.com"
+SITE = "https://stwadd.com"
 
 CSS = """:root{--red:#c41e3a;--dark:#111418;--blue:#2f6fb0;--line:#e6e8eb;--bg:#fff;--muted:#6b7280}
 *{box-sizing:border-box;margin:0;padding:0}

@@ -9,7 +9,7 @@ OLD_SLUG = 'a-how-to-repair-a-leaking-thermos-water-bottle'
 OLD_TITLE = 'How to Repair a Leaking Thermos Water Bottle'
 OLD_DESC_PREFIX = 'Thermoses can develop leaks'
 TODAY = '2026-09-27T08:00:00+08:00'
-SITE = 'https://www.stwadd.com'
+SITE = 'https://stwadd.com'
 
 CTA_EN = '''<h2>Need a Replacement? We Manufacture Drinkware</h2>
 <p>If your bottle is beyond repair, STWADD is a BSCI-certified factory producing vacuum-insulated bottles, tumblers and flasks with OEM/ODM service from 500 pcs. <a href="/categories/drinkware-bottles.html">Browse our drinkware categories</a> or <a href="/contact-us.html">contact our team</a> for a quote. Sourcing across multiple categories? Our <a href="/sourcing-agent.html">China buying office</a> consolidates orders into one container.</p>'''

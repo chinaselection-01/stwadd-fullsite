@@ -147,7 +147,7 @@ function buildPage({name, desc, image, slug, specs, related, url, lang}){
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(name)} | STWADD Vacuum Insulated Drinkware Manufacturer</title>
 <meta name="description" content="${esc((desc||name).slice(0,160))}">
-<link rel="canonical" href="https://www.stwadd.com/${esc(url)}">
+<link rel="canonical" href="https://stwadd.com/${esc(url)}">
 <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
 <style>
 :root{--red:#c41e3a;--dark:#111418;--blue:#2f6fb0;--line:#e6e8eb;--bg:#fff;--muted:#6b7280}

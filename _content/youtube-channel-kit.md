@@ -43,7 +43,7 @@ Factory-direct quotes, no unit prices published: bob@stwadd.com | WhatsApp +86 1
 [第 2 段：关键数字 —— 容量、材质、MOQ、交期、模具费、认证]
 [第 3 段：下一步 —— 留邮箱拿工厂报价 / WhatsApp]
 
-Full specs, carton data and the 192-model catalogue: https://www.stwadd.com/2026-catalog.html
+Full specs, carton data and the 192-model catalogue: https://stwadd.com/2026-catalog.html
 Factory-direct quotes (no unit prices published): bob@stwadd.com | WhatsApp +86 150 8822 8843
 
 #drinkware #tumbler #thermos #OEM #ODM #waterbottle #privatelabel #manufacturing
@@ -57,7 +57,7 @@ Walk through one of our most requested shapes: double-wall 304 stainless steel, 
 
 Capacity 1200ml. 304 stainless steel, BPA-free, lead-free, PFAS-free. MOQ 500-1000 pcs on existing models; new tooling from 3,000 pcs (mould USD 1,000-2,000). Samples 1-3 days from stock, custom samples 7-10 days, production 25-30 days. Free samples - you pay only the courier.
 
-Full specs, carton data and the 192-model catalogue: https://www.stwadd.com/2026-catalog.html
+Full specs, carton data and the 192-model catalogue: https://stwadd.com/2026-catalog.html
 Factory-direct quotes (no unit prices published): bob@stwadd.com | WhatsApp +86 150 8822 8843
 
 #drinkware #tumbler #thermos #OEM #ODM #waterbottle #privatelabel #manufacturing

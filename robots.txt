@@ -169,4 +169,4 @@ Disallow: /login
 Disallow: /register
 Disallow: /shop-cart
 
-Sitemap: https://www.stwadd.com/sitemap.xml
+Sitemap: https://stwadd.com/sitemap.xml

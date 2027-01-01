@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Submit all canonical URLs from sitemap.xml to IndexNow (Bing/ChatGPT/Yandex/DDG).
-Run after the key file is publicly reachable at https://www.stwadd.com/356cc2f51e83dfd917d620d5b2ea655d.txt
+Run after the key file is publicly reachable at https://stwadd.com/356cc2f51e83dfd917d620d5b2ea655d.txt
 Usage: python3 submit_indexnow.py
 """
 import re, json, urllib.request, urllib.error
@@ -12,7 +12,7 @@ ENDPOINT = "https://api.indexnow.org/indexnow"
 def get_canonical_urls():
     raw = open('sitemap.xml', encoding='utf-8').read()
     locs = re.findall(r'<loc>(.*?)</loc>', raw)
-    return [u for u in locs if u.startswith('https://www.stwadd.com/')]
+    return [u for u in locs if u.startswith('https://stwadd.com/')]
 
 def submit(urls):
     payload = json.dumps({"host": HOST, "key": KEY, "urlList": urls}).encode('utf-8')

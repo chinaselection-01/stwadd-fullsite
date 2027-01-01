@@ -42,7 +42,7 @@ if 'static-cat-bar' not in ap: all_ok=False
 
 # sitemap contains all hubs
 sm = open(os.path.join(ROOT,"sitemap.xml"), encoding="utf-8").read()
-miss = [h for h in HUBS if f"https://www.stwadd.com/{h}.html" not in sm]
+miss = [h for h in HUBS if f"https://stwadd.com/{h}.html" not in sm]
 print(f"sitemap hub URLs missing: {miss if miss else 'none'}  {'OK' if not miss else 'FAIL'}")
 if miss: all_ok=False
 

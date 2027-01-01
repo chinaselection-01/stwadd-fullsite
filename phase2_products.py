@@ -55,7 +55,7 @@ for fn, (slug, pname) in url_map.items():
         new = RE_CRUMB_ABS.sub(f'<a href="/{slug}.html">2026 Catalog</a>', new, count=1)
         n_crumb += 1
     if RE_LD_CRUMB.search(new):
-        new = RE_LD_CRUMB.sub(f'"item": "https://www.stwadd.com/{slug}.html"', new, count=1)
+        new = RE_LD_CRUMB.sub(f'"item": "https://stwadd.com/{slug}.html"', new, count=1)
     # (b) meta description
     if RE_META.search(new):
         clean = html.unescape(pname)            # json names may be pre-encoded (Flasks &amp; Thermoses)

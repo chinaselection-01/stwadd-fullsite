@@ -270,8 +270,8 @@ def make_product_html(pd, idx):
     <meta property="og:title" content="{name}">
     <meta property="og:description" content="{desc}">
     <meta property="og:type" content="product">
-    <meta property="og:url" content="https://www.stwadd.com/products/{slug}.html">
-    <link rel="canonical" href="https://www.stwadd.com/products/{slug}.html">
+    <meta property="og:url" content="https://stwadd.com/products/{slug}.html">
+    <link rel="canonical" href="https://stwadd.com/products/{slug}.html">
     
     <script type="application/ld+json">
 {{
@@ -286,7 +286,7 @@ def make_product_html(pd, idx):
     "availability": "https://schema.org/InStock",
     "price": "0.00",
     "priceCurrency": "USD",
-    "url": "https://www.stwadd.com/products/{slug}.html"
+    "url": "https://stwadd.com/products/{slug}.html"
   }}
 }}
     </script>
@@ -295,8 +295,8 @@ def make_product_html(pd, idx):
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    {{ "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.stwadd.com/" }},
-    {{ "@type": "ListItem", "position": 2, "name": "2026 Catalog", "item": "https://www.stwadd.com/2026-catalog.html" }},
+    {{ "@type": "ListItem", "position": 1, "name": "Home", "item": "https://stwadd.com/" }},
+    {{ "@type": "ListItem", "position": 2, "name": "2026 Catalog", "item": "https://stwadd.com/2026-catalog.html" }},
     {{ "@type": "ListItem", "position": 3, "name": "{name}" }}
   ]
 }}
@@ -306,7 +306,7 @@ def make_product_html(pd, idx):
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "Yongkang STWADD Houseware Co., Ltd.",
-  "url": "https://www.stwadd.com",
+  "url": "https://stwadd.com",
   "contactPoint": {{
     "@type": "ContactPoint",
     "telephone": "+86-150-8822-8843",
@@ -736,7 +736,7 @@ def make_product_html(pd, idx):
 </div>
 
 <div class="footer">
-    <p><a href="https://www.stwadd.com"><strong>www.stwadd.com</strong></a> · WhatsApp: <a href="https://wa.me/{wa_number}">+86 150 8822 8843</a> · Email: <a href="mailto:bob@stwadd.com">bob@stwadd.com</a></p>
+    <p><a href="https://stwadd.com"><strong>www.stwadd.com</strong></a> · WhatsApp: <a href="https://wa.me/{wa_number}">+86 150 8822 8843</a> · Email: <a href="mailto:bob@stwadd.com">bob@stwadd.com</a></p>
     <p style="margin-top:6px;font-size:12px;color:#aaa">Yongkang STWADD Houseware Co., Ltd. · No. 138-1, Shifang East Road, Industrial Function Zone (Huku) · Yongkang · Zhejiang 321300 · China</p>
     <p style="font-size:11px;color:#bbb;margin-top:4px">ISO 9001 | SGS | TUV | FDA | LFGB Certified — Premium Drinkware Manufacturer Since 2002</p>
 </div>

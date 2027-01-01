@@ -9,7 +9,7 @@ OLD_SLUG = 'a-how-to-repair-a-leaking-thermos-water-bottle'
 OLD_TITLE = 'How to Repair a Leaking Thermos Water Bottle'
 OLD_DESC_PREFIX = 'Thermoses can develop leaks'
 TODAY = '2026-10-05T10:00:00+08:00'
-SITE = 'https://www.stwadd.com'
+SITE = 'https://stwadd.com'
 LASTMOD = '2026-10-05'
 
 CTA_EN = '''<h2>One Supplier or a Buying Office? We Do Both</h2>

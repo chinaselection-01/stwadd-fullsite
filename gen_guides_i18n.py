@@ -15,7 +15,7 @@ import json
 import os
 
 ROOT = "/Users/mapingyuan/WorkBuddy/2026-07-24-11-47-23/stwadd-fullsite"
-SITE = "https://www.stwadd.com"
+SITE = "https://stwadd.com"
 LANGS = ["es", "pt", "ru", "ar"]
 
 SLUGS = {

@@ -48,7 +48,7 @@ with open(llms_path) as f:
 # Add catalog section
 catalog_entry = """\n
 ## 2026 Product Catalog (167 Products)
-- Full catalog with specifications: https://www.stwadd.com/2026-catalog.html
+- Full catalog with specifications: https://stwadd.com/2026-catalog.html
 - Individual product detail pages with SEO optimization, structured data, and direct WhatsApp inquiry
 - Products include: insulated cups, vacuum flasks, coffee mugs, plastic tumblers, car cups, straw cups, gift sets, large capacity jugs"""
 
@@ -58,10 +58,10 @@ if '2026 Product Catalog' not in llms:
 product_sample = "\n- Sample product pages: "
 for i in range(min(5, len(slugs))):
     s = slugs[i]
-    product_sample += f"https://www.stwadd.com/products/{s['slug']}.html, "
+    product_sample += f"https://stwadd.com/products/{s['slug']}.html, "
 if 'Sample product pages:' not in llms:
     llms += product_sample.rstrip(', ')
-    llms += "\n- All 167 product pages available via https://www.stwadd.com/2026-catalog.html\n"
+    llms += "\n- All 167 product pages available via https://stwadd.com/2026-catalog.html\n"
 
 with open(llms_path, 'w') as f:
     f.write(llms)
@@ -80,7 +80,7 @@ if 'knowsAbout' in identity:
         "@type": "ItemList",
         "name": "2026 Product Catalog",
         "numberOfItems": 167,
-        "url": "https://www.stwadd.com/2026-catalog.html",
+        "url": "https://stwadd.com/2026-catalog.html",
         "description": "Complete 2026 product catalog with SEO-optimized product detail pages"
     })
 
@@ -114,7 +114,7 @@ today = datetime.now().strftime('%Y-%m-%d')
 new_entries = []
 for s in slugs:
     entry = f"""  <url>
-    <loc>https://www.stwadd.com/products/{s['slug']}.html</loc>
+    <loc>https://stwadd.com/products/{s['slug']}.html</loc>
     <lastmod>{today}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -127,7 +127,7 @@ sitemap = sitemap.replace('</urlset>', '\n'.join(new_entries) + '\n</urlset>')
 # Also add the catalog page if not present
 if '2026-catalog.html' not in sitemap:
     catalog_entry = f"""  <url>
-    <loc>https://www.stwadd.com/2026-catalog.html</loc>
+    <loc>https://stwadd.com/2026-catalog.html</loc>
     <lastmod>{today}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -151,4 +151,4 @@ print(f"  sitemap.xml updated: {os.path.exists(sitemap_path)}")
 # Print sample links
 print(f"\nSample product URLs:")
 for s in slugs[:5]:
-    print(f"  https://www.stwadd.com/products/{s['slug']}.html")
+    print(f"  https://stwadd.com/products/{s['slug']}.html")

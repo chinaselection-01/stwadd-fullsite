@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>STWADD 2026 Product Slideshow — Browse Our Drinkware Collection | STWADD</title>
 <meta name="description" content="Browse the STWADD 2026 drinkware collection slide by slide. Insulated bottles, tumblers, flasks and cups for OEM/ODM wholesale.">
-<link rel="canonical" href="https://www.stwadd.com/catalog-slideshow.html">
+<link rel="canonical" href="https://stwadd.com/catalog-slideshow.html">
 <link rel="icon" type="image/png" href="/images/favicon-s-blue.png">
 <meta property="og:title" content="STWADD 2026 Product Slideshow">
 <meta property="og:description" content="Browse our drinkware collection slide by slide.">
-<meta property="og:url" content="https://www.stwadd.com/catalog-slideshow.html">
+<meta property="og:url" content="https://stwadd.com/catalog-slideshow.html">
 <style>
 :root{
   --gold:#F8C221; --gold-2:#d4a40a; --ink:#0d0f12; --ink-2:#171a1f;
@@ -419,14 +419,14 @@ body{
       });
     }
     // mailto
-    var lines=favs.map(function(f,i){return (i+1)+'. '+f.name+'  —  '+(f.url?'https://www.stwadd.com'+f.url:'')});
+    var lines=favs.map(function(f,i){return (i+1)+'. '+f.name+'  —  '+(f.url?'https://stwadd.com'+f.url:'')});
     var body='Hello STWADD,%0A%0AI am interested in these products:%0A%0A'+lines.join('%0A')+'%0A%0APlease send specs, MOQ and best price.%0A%0AThanks.';
     $('btnInquiry').href='mailto:bob@stwadd.com?subject='+encodeURIComponent('Product inquiry — '+favs.length+' items')+'&body='+body;
   }
   function copyList(){
     if(!favs.length){toast('Shortlist is empty');return}
     var txt='STWADD 2026 — My shortlist\n\n'+favs.map(function(f,i){
-      return (i+1)+'. '+f.name+(f.url?'\n   https://www.stwadd.com'+f.url:'');
+      return (i+1)+'. '+f.name+(f.url?'\n   https://stwadd.com'+f.url:'');
     }).join('\n');
     if(navigator.clipboard&&navigator.clipboard.writeText){
       navigator.clipboard.writeText(txt).then(function(){toast('Copied ✓')},function(){fallbackCopy(txt)});
