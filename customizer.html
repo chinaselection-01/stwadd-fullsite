@@ -148,7 +148,7 @@
 
 <div class="top-bar"><div class="container"><span>🌍 Custom Drinkware Design Studio Since 2017</span><span>📧 bob@stwadd.com</span></div></div>
 <header class="header-main"><div class="container">
-  <a href="/" class="logo"><img src="/images/stwadd-logo.png" alt=""></a>
+  <a href="/" class="logo"><img src="/images/stwadd-logo.png" alt="STWADD — drinkware manufacturer logo" width="600" height="156"></a>
   <nav class="nav-links">
     <a href="/">Home</a>
     <a href="/all-products.html">Products</a>
@@ -415,7 +415,7 @@ s = d.getElementsByTagName('script')[0]; s.parentNode.insertBefore(j, s);
       d.className='el-item'+(i===selected?' active':'');
       var thumb = el.type==='text'
         ? '<span style="font-size:13px;color:'+el.color+'">T</span>'
-        : '<img src="'+el.img.src+'" alt="">';
+        : '<img src="'+el.img.src+'" alt="" loading="lazy">';
       var nm = el.type==='text' ? el.text : 'Logo image';
       d.innerHTML='<span class="thumb">'+thumb+'</span><span class="nm">'+escapeHtml(nm)+'</span><button class="del" title="Delete">×</button>';
       d.addEventListener('click',function(e){

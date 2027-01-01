@@ -15,6 +15,18 @@ Disallow: /shop-cart
 Disallow: /*?*
 Disallow: /?*
 Disallow: /index.php
+# Internal remediation baseline snapshots. These are historical copies of the
+# homepage / catalog / a sample product page kept for audit purposes. They are
+# also marked noindex in the HTML. Blocking them stops crawlers from spending
+# budget on duplicate content and from picking up the stale sitemap copy that
+# ships inside this folder. No real content lives here.
+Disallow: /versions/
+# NOTE: /v1.5.11/, /v1.5.10/ and /uncache/ are NOT blocked on purpose —
+# their CSS/JS files are actively referenced by live pages, and blocking a
+# static asset also blocks its rendering for crawlers.
+Disallow: /v1.5.8/
+Disallow: /_content/
+Disallow: /__pycache__/
 
 # AI/LLM crawler rules - allow full access for GEO
 User-agent: GPTBot
