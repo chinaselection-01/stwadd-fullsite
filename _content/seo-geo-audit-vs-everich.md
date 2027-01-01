@@ -1,4 +1,4 @@
-# SEO / GEO 审查报告 — www.stwadd.com 对比 everich.com
+# SEO / GEO 审查报告 — stwadd.com 对比 everich.com
 
 > 审查日期：2026-10-27
 > 对标站：https://everich.com（Everich and Tomic Housewares Co., Ltd.，宁波）

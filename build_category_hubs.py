@@ -314,7 +314,7 @@ def build_page(cat, products, all_slugs):
 {faq_html}
   </div>
 {related_html}
-  <div class="footer">Yongkang STWADD Houseware Co., Ltd &middot; <a href="{esc(SITE)}">www.stwadd.com</a> &middot; <a href="/all-products.html">Full Catalog</a></div>
+  <div class="footer">Yongkang STWADD Houseware Co., Ltd &middot; <a href="{esc(SITE)}">stwadd.com</a> &middot; <a href="/all-products.html">Full Catalog</a></div>
 </div>
 </body>
 </html>

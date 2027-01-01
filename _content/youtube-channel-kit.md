@@ -15,7 +15,7 @@ A factory-backed drinkware supply company (est. 2017) producing to buyers' own s
 
 Free samples - you pay only the courier. Ready stock ships in 7-15 days; samples 1-3 days, custom samples 7-10 days, production 25-30 days. MOQ 500-1000 pcs on existing models, new tooling from 3,000 pcs (moulds USD 1,000-2,000). 304/316 steel, lead-free, PFAS-free, ISO 9001, SGS and TUV tested. Also a China buying office for retail chains: 12 categories, container consolidation, 3-5% commission.
 
-Factory-direct quotes, no unit prices published: bob@stwadd.com | WhatsApp +86 150 8822 8843 | www.stwadd.com
+Factory-direct quotes, no unit prices published: bob@stwadd.com | WhatsApp +86 150 8822 8843 | stwadd.com
 #drinkware #OEM #tumbler
 ```
 
@@ -88,7 +88,7 @@ Factory-direct quotes (no unit prices published): bob@stwadd.com | WhatsApp +86 
 **改名的操作路径**：YouTube Studio → 左下角「设置」→ 「频道」→ 「修改 YouTube 频道名称」/「自定义网址」。
 ⚠️ **YouTube 改名有冷却期：每 14 天才能改一次名称或 handle**。所以**一次改对**——建议直接用 `STWADD` 或 `STWADD Drinkware`（后者更不容易撞名）。
 
-**改完立刻要做**：把新频道链接同步到 `www.stwadd.com`（现在链的 283 处 `@stwaddhouseware` 如果 handle 变了要一起改）+ 把 `sameAs` 加进站上 Organization 结构化数据 + 提交 sitemap。
+**改完立刻要做**：把新频道链接同步到 `stwadd.com`（现在链的 283 处 `@stwaddhouseware` 如果 handle 变了要一起改）+ 把 `sameAs` 加进站上 Organization 结构化数据 + 提交 sitemap。
 
 ---
 
@@ -100,7 +100,7 @@ Factory-direct quotes (no unit prices published): bob@stwadd.com | WhatsApp +86 
                 YOUR FACTORY IN YONGKANG, CHINA
         Insulated bottles · Tumblers · Flasks · Car cups · 192 models
         Free samples — you pay only the courier
-                www.stwadd.com
+                stwadd.com
 ```
 （放在图中央安全区，避开右下角频道名和头像遮挡区）
 
@@ -109,7 +109,7 @@ Factory-direct quotes (no unit prices published): bob@stwadd.com | WhatsApp +86 
 ## 5. 频道「短说明 / 主页」区一句话（如果需要短的）
 
 ```
-Factory-backed drinkware supply in Yongkang, China. 192 models, free samples, 25-30 day production. www.stwadd.com
+Factory-backed drinkware supply in Yongkang, China. 192 models, free samples, 25-30 day production. stwadd.com
 ```
 
 ---

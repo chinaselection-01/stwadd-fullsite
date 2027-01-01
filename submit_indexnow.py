@@ -6,7 +6,7 @@ Usage: python3 submit_indexnow.py
 import re, json, urllib.request, urllib.error
 
 KEY = "356cc2f51e83dfd917d620d5b2ea655d"
-HOST = "www.stwadd.com"
+HOST = "stwadd.com"
 ENDPOINT = "https://api.indexnow.org/indexnow"
 
 def get_canonical_urls():
