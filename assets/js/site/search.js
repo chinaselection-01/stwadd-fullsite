@@ -18,6 +18,7 @@
       empty: 'Type at least 2 characters to search.',
       none: 'No results for',
       count: 'results',
+      error: 'Search index unavailable. Please try again.',
       suggest: 'Try: insulated tumbler, MOQ, 316 steel, custom logo bottle',
       readMore: 'Read page'
     },
@@ -27,6 +28,7 @@
       empty: 'Введите не менее 2 символов для поиска.',
       none: 'Ничего не найдено по запросу',
       count: 'результатов',
+      error: 'Индекс поиска недоступен. Попробуйте ещё раз.',
       suggest: 'Попробуйте: термокружка, MOQ, сталь 316, бутылка с логотипом',
       readMore: 'Открыть'
     },
@@ -36,6 +38,7 @@
       empty: 'Escribe al menos 2 caracteres para buscar.',
       none: 'Sin resultados para',
       count: 'resultados',
+      error: 'El índice de búsqueda no está disponible. Inténtalo de nuevo.',
       suggest: 'Prueba: vaso térmico, MOQ, acero 316, botella con logo',
       readMore: 'Ver página'
     },
@@ -45,6 +48,7 @@
       empty: 'Digite ao menos 2 caracteres para buscar.',
       none: 'Nenhum resultado para',
       count: 'resultados',
+      error: 'O índice de busca não está disponível. Tente novamente.',
       suggest: 'Tente: copo térmico, MOQ, aço 316, garrafa com logotipo',
       readMore: 'Ver página'
     },
@@ -54,14 +58,17 @@
       empty: 'اكتب حرفين على الأقل للبحث.',
       none: 'لا توجد نتائج لـ',
       count: 'نتيجة',
+      error: 'فهرس البحث غير متاح. يرجى المحاولة مرة أخرى.',
       suggest: 'جرّب: كوب حراري، الحد الأدنى للطلب، فولاذ 316، زجاجة بشعار',
       readMore: 'افتح الصفحة'
     }
   };
   var T = STRINGS[LANG] || STRINGS.en;
 
-  var state = { items: null, loading: false, failed: false };
-
+  // pending 保存加载中的回调队列。
+  // 注意：早期版本在 state.loading 为 true 时直接 return，会把后来的回调丢掉，
+  // 导致用户在索引下载完成前输入关键词时那次搜索永远不执行（页面卡在 Loading index…）。
+  var state = { items: null, loading: false, failed: false, retried: false, pending: [] };
   function $(sel) { return document.querySelector(sel); }
 
   function esc(s) {
@@ -117,9 +124,28 @@
     return out.filter(function (t) { return t.length > 0; });
   }
 
+  function flushPending(items) {
+    var list = state.pending;
+    state.pending = [];
+    for (var i = 0; i < list.length; i++) {
+      try { list[i](items); } catch (e) { /* 单个回调出错不影响其他 */ }
+    }
+  }
+
+  /** 索引就绪后，若输入框里已有内容，补跑一次搜索 */
+  function rerunTypedQuery() {
+    var input = $('#stwadd-search-input');
+    if (!input) return;
+    var v = input.value || '';
+    if (v.trim().length >= 2) search(v);
+  }
+
   function load(cb) {
-    if (state.items) { cb(state.items); return; }
-    if (state.loading) { return; }
+    if (typeof cb === 'function') state.pending.push(cb);
+    if (state.items) { flushPending(state.items); return; }
+    if (state.loading) { return; } // 已在下载，等 flushPending 统一回调
+    // 彻底失败过，允许用户再次输入时重新拉取索引，而不是永久不可用
+    state.failed = false;
     state.loading = true;
     fetch(INDEX_URL, { credentials: 'same-origin' })
       .then(function (r) {
@@ -129,12 +155,22 @@
       .then(function (data) {
         state.items = (data && data.items) || [];
         state.loading = false;
-        cb(state.items);
+        var wasRetry = state.retried;
+        flushPending(state.items);
+        // 重试成功时，把用户已经输入的关键词补跑一次，
+        // 否则之前那次失败会在结果区留下一个空错误提示。
+        if (wasRetry) rerunTypedQuery();
       })
       .catch(function () {
         state.loading = false;
+        // 第一次失败：网络/CDN 抖动，先自动重试一次，期间保留待执行的回调
+        if (!state.retried) {
+          state.retried = true;
+          setTimeout(function () { load(); }, 1200);
+          return;
+        }
         state.failed = true;
-        cb(null);
+        flushPending(null);
       });
   }
 
@@ -272,7 +308,7 @@
       load(function (items) {
         if (!items) {
           var box = $('#stwadd-search-results');
-          if (box) box.innerHTML = '<div class="s-empty">Search index unavailable.</div>';
+          if (box) box.innerHTML = '<div class="s-empty">' + esc(T.error) + '</div>';
           return;
         }
         run(items, tokens, query);
@@ -299,10 +335,16 @@
     if (!input) return;
 
     // 预热索引。同时支持 ?q= 与框架使用的 ?keyword=
-    load(function () {
+    load(function (items) {
       var sp = new URLSearchParams(location.search);
       var pre = sp.get('q') || sp.get('keyword');
-      if (pre) { input.value = pre; search(pre); }
+      if (pre) {
+        input.value = pre;
+        search(pre);
+        return;
+      }
+      // 索引已就绪但用户还没输入：把静态占位文案换成正确的空状态提示
+      if (items) render(items, [], input.value);
     });
 
     // 用户还没输入时也预取索引，避免首次输入的等待。
